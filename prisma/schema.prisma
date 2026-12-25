@@ -1,0 +1,23 @@
+// Future server CMS schema. NOT connected: no DATABASE_URL has been provided.
+// Phase 1 is a static publication with a local Editorial Studio.
+generator client { provider = "prisma-client-js" }
+datasource db { provider = "postgresql"; url = env("DATABASE_URL"); directUrl = env("DIRECT_URL") }
+enum RoleName { ADMIN EDITOR AUTHOR CONTRIBUTOR }
+enum ArticleStatus { DRAFT IN_REVIEW SCHEDULED PUBLISHED UNPUBLISHED ARCHIVED }
+model Role { id String @id @default(cuid()); name RoleName @unique; users User[] }
+model User { id String @id @default(cuid()); email String @unique; name String?; passwordHash String; roleId String; role Role @relation(fields:[roleId],references:[id]); articles Article[]; createdAt DateTime @default(now()) }
+model Author { id String @id @default(cuid()); name String; slug String @unique; bio String?; articles Article[] }
+model Category { id String @id @default(cuid()); name String; slug String @unique; description String; articles ArticleCategory[] }
+model Tag { id String @id @default(cuid()); name String; slug String @unique; articles ArticleTag[] }
+model Article { id String @id @default(cuid()); title String; slug String @unique; excerpt String; body String; status ArticleStatus @default(DRAFT); featured Boolean @default(false); seoTitle String?; metaDescription String?; canonicalCategoryId String?; authorId String?; author Author? @relation(fields:[authorId],references:[id]); userId String?; user User? @relation(fields:[userId],references:[id]); categories ArticleCategory[]; tags ArticleTag[]; references Reference[]; images Image[]; publishedAt DateTime?; scheduledAt DateTime?; createdAt DateTime @default(now()); updatedAt DateTime @updatedAt }
+model ArticleCategory { articleId String; categoryId String; article Article @relation(fields:[articleId],references:[id]); category Category @relation(fields:[categoryId],references:[id]); @@id([articleId,categoryId]) }
+model ArticleTag { articleId String; tagId String; article Article @relation(fields:[articleId],references:[id]); tag Tag @relation(fields:[tagId],references:[id]); @@id([articleId,tagId]) }
+model Reference { id String @id @default(cuid()); label String; url String; articleId String; article Article @relation(fields:[articleId],references:[id]) }
+model Image { id String @id @default(cuid()); url String; alt String; credit String?; articleId String?; article Article? @relation(fields:[articleId],references:[id]) }
+model NewsletterSubscriber { id String @id @default(cuid()); email String @unique; status String @default("pending"); createdAt DateTime @default(now()) }
+model Bookmark { id String @id @default(cuid()); userId String; articleSlug String; createdAt DateTime @default(now()) }
+model Feedback { id String @id @default(cuid()); articleSlug String; rating String; message String?; createdAt DateTime @default(now()) }
+model SiteSettings { id String @id @default(cuid()); key String @unique; value String }
+model Redirect { id String @id @default(cuid()); fromPath String @unique; toPath String; statusCode Int @default(301) }
+model EditorialCollection { id String @id @default(cuid()); name String; slug String @unique; description String? }
+model GlossaryTerm { id String @id @default(cuid()); term String; slug String @unique; definition String; example String?; related String? }
