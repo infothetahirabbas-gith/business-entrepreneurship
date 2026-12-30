@@ -71,10 +71,10 @@ def load_articles():
  for f in sorted(glob.glob(os.path.join(ROOT,"data","articles-*.json"))):
   with open(f) as fh: arts+=json.load(fh)
  for i,a in enumerate(arts):
-  a["image"]=img(ART_IMAGES[i%len(ART_IMAGES)])
-  a["alt"]=f"Business illustration for {a['title']}"
+  a["image"]=img(a["image"]) if a.get("image") else img(ART_IMAGES[i%len(ART_IMAGES)])
+  a["alt"]=a.get("alt") or f"Business illustration for {a['title']}"
   words=len((a["intro"]+" "+" ".join(p for s in a["sections"] for p in s["paras"])).split())
-  a["words"]=words; a["reading"]=max(3,round(words/200)); a["date"]=TODAY; a["updated"]=TODAY
+  a["words"]=words; a["reading"]=max(3,round(words/200)); a["date"]=a.get("date") or TODAY; a["updated"]=a.get("updated") or a["date"]
   a["url"]=f"/articles/{a['slug']}/"; a["categoryName"]=CAT[a["category"]][1]
  return arts
 ARTS=load_articles()
@@ -146,7 +146,7 @@ def picks(slugs,n=3):
 
 def homepage():
  featured=picks(["how-to-start-a-business","product-market-fit","cash-flow-management","how-to-build-a-brand"],4)
- latest=ARTS[:12]
+ latest=sorted(ARTS,key=lambda a:a["date"],reverse=True)[:12]
  latest_html='<div class="grid g3" id="latest-grid">'+"".join(card(a) if i<6 else card(a).replace('<article','<article hidden',1) for i,a in enumerate(latest))+'</div><p style="text-align:center;margin-top:24px"><button class="btn ghost" data-load-more="latest-grid">Load more articles</button></p>'
  cats_html='<div class="grid g4">'+"".join(
   f'<article class="card cat-card reveal"><img loading="lazy" src="{img(c[5],700)}" alt="{esc(c[6])}"><div class="pad"><h3><a href="/business/{c[0]}/">{esc(c[1])}</a></h3><p class="muted">{esc(c[2])}</p><div class="meta"><span>{sum(1 for a in ARTS if a["category"]==c[0])} article(s)</span><a href="/business/{c[0]}/">Explore</a></div></div></article>' for c in CATS)+'</div>'
