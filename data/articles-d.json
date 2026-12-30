@@ -66,6 +66,13 @@
      "Use this monthly checklist: 1) check hours, phone, website and categories are still correct; 2) reply to new reviews and ask recent customers, neutrally, for honest feedback; 3) add a few real photos; 4) check your name, address and phone on your website and main directories; 5) publish or improve one useful service or local page only if you have real content for it; 6) note profile calls, direction requests, website clicks and actual enquiries or bookings in a simple log.",
      "Measure outcomes, not vanity. A rise in profile views means little if calls and bookings do not follow, and a single search from your own phone is not a ranking report, because distance changes results for every searcher. Compare the same measures month to month, note seasonal effects, and fix the weakest step in the chain from search to enquiry. Your next step today is simple: verify the profile, correct the name, category and address setup, then start the monthly routine."
     ]
+   },
+   {
+    "heading": "Worked example: a 30-day local visibility check",
+    "paras": [
+     "Pick one service and one town, then search for it the way a customer would, on a phone, without your business name. Note where you appear, which competitors show above you, and what their profiles have that yours does not: recent photos, answered reviews, opening hours, services listed. Fix the gaps in that order, because a complete profile with fresh photos and replied-to reviews usually beats a clever description. Then ask every happy customer for a review with a direct link, and reply to each one by name and service. Reviews are not decoration; they are the text search engines and customers both read.",
+     "Track three numbers monthly: calls from the profile, direction requests, and website visits from the profile. If calls rise but bookings do not, the problem is your offer or response speed, not visibility. If nothing moves after a month of complete information and steady reviews, check for a duplicate listing or a wrong primary category, the two most common silent blockers. Keep name, address and phone identical everywhere your business is listed, including your own website footer."
+    ]
    }
   ],
   "slug": "local-seo-google-business-profile",
@@ -82,7 +89,15 @@
    "Genuine reviews, real photos and useful local pages beat shortcuts that risk suspension.",
    "Track calls, directions, clicks and actual enquiries monthly, not profile views alone."
   ],
-  "title": "Local SEO for Small Business: A Practical Google Business Profile Guide"
+  "title": "Local SEO for Small Business: A Practical Google Business Profile Guide",
+  "seoTitle": "Local SEO: Google Business Profile Guide",
+  "metaDescription": "Local SEO for small business: set up and improve your Google Business Profile, reviews, photos and local pages so nearby customers find and trust you.",
+  "sources": [
+   {
+    "label": "Google Business Profile Help: Create or claim your profile",
+    "url": "https://support.google.com/business/answer/7039811"
+   }
+  ]
  },
  {
   "alt": "Creator planning a digital product with notes and a laptop",
@@ -158,6 +173,13 @@
      "Get first sales from people who already have the problem: your email list, past clients, relevant communities where self-promotion is allowed, complementary partners, and content showing the product solving the problem. Ask early buyers what nearly stopped them and what they used first, then fix the listing, instructions or product in that order. Never invent testimonials or sales figures.",
      "Your next step is a one-week test, not a rebrand. Write the buyer, problem, outcome and price in one sentence each, build the smallest complete version, choose one channel after checking its current fees and tax role, and offer it to a defined group with clear licence and refund terms. If people pay, improve from buyer evidence. If they do not, change the problem, audience or offer before building more."
     ]
+   },
+   {
+    "heading": "Worked example: pricing the smallest product",
+    "paras": [
+     "Suppose your smallest product is a template pack that saves a buyer two hours. Price from the outcome, not your effort: if the buyer values their time at 25 an hour, a 19 to 29 price is easy to justify, while 99 needs proof you may not have yet. Your margin maths is simple: price minus payment fees, platform fees and refund allowance. At a 29 price with roughly 10 percent in combined fees, you keep about 26 before tax. Ten sales a week is about 260 a week, which tells you quickly whether the product deserves a bigger version.",
+     "Before launch, test the full path yourself with a real purchase: checkout, delivery email, download, and a refund request. Most early digital product failures are boring: files that will not open on a phone, delivery emails in spam, no clear licence terms. Write the licence in plain language, state who the product is not for, and set a refund window you can honour without resentment. Those three lines prevent most disputes."
+    ]
    }
   ],
   "slug": "how-to-sell-digital-products-online",
@@ -174,7 +196,19 @@
    "Compare channels on total fees, tax role, payout, refunds and customer data, checked on current terms.",
    "Tax follows jurisdiction and buyer location, so keep records and check official guidance early."
   ],
-  "title": "How to Sell Digital Products Online: From Smallest Product to First Sales"
+  "title": "How to Sell Digital Products Online: From Smallest Product to First Sales",
+  "seoTitle": "How to Sell Digital Products Online",
+  "metaDescription": "How to sell digital products online, from the smallest viable product to first sales: pricing, checkout, delivery, refunds and honest launch checks.",
+  "sources": [
+   {
+    "label": "U.S. Small Business Administration: Plan your business",
+    "url": "https://www.sba.gov/business-guide/plan-your-business"
+   },
+   {
+    "label": "IRS: Small businesses and self-employed",
+    "url": "https://www.irs.gov/businesses/small-businesses-self-employed"
+   }
+  ]
  },
  {
   "alt": "Planner and checklist on a desk used to organise standard operating procedures for a small business",
@@ -243,6 +277,13 @@
      "Before calling an SOP finished, run this checklist: title starts with a verb; trigger, owner, doer and backup are named; tools and access are listed; steps are numbered with one action each; exceptions and stop-and-ask limits are clear; the completion check is observable; the record and its location are stated; version and review date are set; and a new person has tested it unaided. If any item fails, the SOP is a draft, not a standard.",
      "Review each SOP on its review date and whenever the tool, supplier, price or rule behind it changes, and ask the doer what has drifted in practice. Your next step today is small: pick the highest-scoring job from your priority list, watch it done once, draft the eight sections, and test it this week. One tested SOP that removes daily interruptions is worth more than a folder of untested documents. Small, finished and used beats comprehensive and ignored every time in a busy small business."
     ]
+   },
+   {
+    "heading": "Worked example: one SOP on one page",
+    "paras": [
+     "Take a task that goes wrong when you are away, for example closing the shop or sending invoices. Write the SOP as numbered steps a new hire can follow without asking you: purpose in one line, tools needed, steps in order, what done looks like, and what to do when something is missing. Keep it to one page. If it runs longer, the task is probably two procedures, so split it. Add a photo or screenshot where words are ambiguous, such as where files are saved or how a display should look.",
+     "Test the SOP by handing it to someone who has never done the task and watching silently. Every question they ask is a missing line. Date the document, name an owner, and review it when the process changes, not on a fixed calendar. Five tested one-page SOPs for your most repeated tasks will save more time than a fifty-page manual nobody opens. Store them where the work happens, linked from the tool or folder they describe."
+    ]
    }
   ],
   "slug": "standard-operating-procedures-small-business",
@@ -259,7 +300,15 @@
    "Draft with the doer; test silently on a new person.",
    "One current version, where work happens, with owner and review date."
   ],
-  "title": "Standard Operating Procedures for Small Business: A Practical Guide"
+  "title": "Standard Operating Procedures for Small Business: A Practical Guide",
+  "seoTitle": "Standard Operating Procedures for Small Business",
+  "metaDescription": "Standard operating procedures for small business: write short, usable SOPs for repeat tasks, train staff on them and keep them current without bureaucracy.",
+  "sources": [
+   {
+    "label": "U.S. Small Business Administration: Manage your business",
+    "url": "https://www.sba.gov/business-guide/manage-your-business"
+   }
+  ]
  },
  {
   "alt": "Stack of newspapers representing a newsletter business choosing between sponsorship and subscription models",
@@ -328,6 +377,13 @@
      "Track metrics matching the model: sponsorships, opens, clicks and renewals; paid subscriptions, conversion, churn and revenue per issue after fees; products and services, sales per send, refunds and delivery hours. Across all models watch unsubscribes, spam complaints, replies and deliverability, because a list that stops reaching inboxes earns nothing.",
      "Checklist before you monetise: define the reader in one line; pick one primary model and one secondary model; write your disclosure wording; set sponsor and affiliate rules; decide the free and paid split if charging readers; compare total platform and payment fees; and plan how you will keep publishing if income is slow at first. Your next step is to survey or interview a small group of readers about their costliest problem, then test one offer against that answer."
     ]
+   },
+   {
+    "heading": "Worked example: what 1,000 subscribers can earn",
+    "paras": [
+     "Use your own numbers, but the arithmetic is instructive. With 1,000 subscribers and a paid tier at 6 a month, a 5 percent conversion gives 50 paying readers and 300 a month before platform and payment fees. A single sponsor slot sold at a modest 150 per issue, twice a month, matches that without a paywall. The lesson is not the figures, which vary by niche, but the order: sponsorships monetise attention you already have, subscriptions monetise depth, and products monetise trust. Most small newsletters should test sponsorships or a small product before building a paid tier.",
+     "Whichever model you choose, protect the asset: a clean list. Remove inactive subscribers periodically, keep a consistent send time, and disclose sponsorships clearly in the issue, not buried in a footer. Readers forgive ads they can see; they unsubscribe over ads disguised as editorial. Track revenue per subscriber monthly so you can compare models honestly instead of by feel."
+    ]
    }
   ],
   "slug": "newsletter-business-monetisation-models",
@@ -344,7 +400,19 @@
    "Label sponsorships and affiliate links clearly; trust underpins every model.",
    "Compare percentage, flat and payment fees together; confirm list export."
   ],
-  "title": "Newsletter Business Monetization Models: How to Choose the Right One"
+  "title": "Newsletter Business Monetization Models: How to Choose the Right One",
+  "seoTitle": "Newsletter Business Monetization Models",
+  "metaDescription": "Newsletter business monetization models compared: subscriptions, sponsorships, products and services, and how to choose the right mix for your audience.",
+  "sources": [
+   {
+    "label": "U.S. Small Business Administration: Plan your business",
+    "url": "https://www.sba.gov/business-guide/plan-your-business"
+   },
+   {
+    "label": "GOV.UK: Business and self-employed",
+    "url": "https://www.gov.uk/browse/business"
+   }
+  ]
  },
  {
   "alt": "Planner and calendar pages used to schedule focused work blocks",
@@ -413,6 +481,13 @@
      "Once a week, spend about 20 minutes reviewing which blocks held, which broke, and why. Use this checklist: Did the two focus blocks have one outcome each? Was admin batched or scattered? Were buffers large enough? Which interruption repeated, and can a process, template or delegated decision prevent it next week? What one task deserves a protected block before anything else?",
      "Change one variable at a time, such as moving a block, shortening it, or giving a recurring decision to a team member with clear limits. Time blocking succeeds for owners when it protects a small amount of important work and gives interruptions a procedure, not when the calendar looks impressive. Start tomorrow with two blocks, one admin batch, one buffer and a ready-to-resume note, then judge the system after a week of real days."
     ]
+   },
+   {
+    "heading": "Worked example: a realistic blocked day",
+    "paras": [
+     "Start with fixed commitments, then place two focus blocks of 60 to 90 minutes where your energy is best, usually before midday. Put admin, email and messages into two batched windows instead of letting them leak across the day. Leave at least one buffer block of 30 minutes unassigned; interrupted days need somewhere for surprises to land that is not your focus time. A workable pattern for many owners: focus 9:00 to 10:30, messages and admin 10:30 to 11:00, meetings late morning, second focus early afternoon, buffer before close.",
+     "Review the week for ten minutes on Friday: which blocks held, which were raided, and by what. If customers always interrupt the same block, move it rather than defending it. Time blocking fails when it pretends the business will behave; it works when the calendar reflects how interruptions actually arrive. Protect sleep and one genuine break the same way, because a system that only works when you are exhausted is not a system."
+    ]
    }
   ],
   "slug": "time-blocking-for-business-owners",
@@ -429,7 +504,15 @@
    "When a block breaks, write a ready-to-resume note, then resume, shrink or move the block.",
    "Review weekly and fix the most repeated interruption with a process or a delegated decision."
   ],
-  "title": "Time Blocking for Business Owners: A Realistic System for Interrupted Days"
+  "title": "Time Blocking for Business Owners: A Realistic System for Interrupted Days",
+  "seoTitle": "Time Blocking for Business Owners",
+  "metaDescription": "Time blocking for business owners with interrupted days: a realistic system for focus blocks, admin, meetings and buffer time that survives real life.",
+  "sources": [
+   {
+    "label": "U.S. Small Business Administration: Manage your business",
+    "url": "https://www.sba.gov/business-guide/manage-your-business"
+   }
+  ]
  },
  {
   "alt": "Founder workspace with sketches and notes for evaluating a niche business idea",
@@ -498,6 +581,13 @@
      "Score each idea from 1 to 5 on this checklist: audience clarity, problem pain, evidence of payment, reachability, competitive opening, delivery fit, regulation burden, and repeat or referral potential. Write the evidence beside every score. A high total built on guesses is weaker than a moderate total built on interviews, prices and named channels, so mark unknowns honestly instead of averaging them away.",
      "Finish with a validation test that asks for a real commitment: a paid pilot, a deposit, a pre-order, a booked consultation or a small trial with a defined end date. Set your pass mark before you start, such as a number of paying pilot customers from a defined outreach effort, and decide in advance what result means proceed, revise or stop. A niche idea earns commitment by surviving that test, not by sounding clever on a list. Keep the test small enough that a negative result is useful information, not a financial setback you must defend."
     ]
+   },
+   {
+    "heading": "Worked example: scoring a niche in an afternoon",
+    "paras": [
+     "Write the niche as a sentence: who pays, for what outcome, instead of what alternative. Then score five things from 1 to 5: pain intensity, ability to pay, how easily you can reach buyers, competition quality, and your unfair advantage such as experience or access. A niche scoring high on pain and reach but low on ability to pay is a hobby market. A niche with money but no reachable channel will eat your marketing budget. The total matters less than spotting a fatal low score early, before you build anything.",
+     "Validate with money-shaped evidence: pre-orders, deposits, paid pilots, or at minimum booked calls where prospects describe the problem unprompted. Compliments and survey clicks are weak signals. Interview ten target buyers and ask what they already spend to solve the problem today; existing spend is the clearest proof a niche is real. If nobody spends anything, you must create a market, which is slower and more expensive than serving one."
+    ]
    }
   ],
   "slug": "niche-business-ideas-how-to-evaluate",
@@ -514,7 +604,14 @@
    "Check competition, delivery capacity and regulation before pricing the idea as viable.",
    "Score the idea with evidence, then require a paid pilot or similar commitment before committing."
   ],
-  "title": "Niche Business Ideas: How to Evaluate One Before You Commit"
+  "title": "Niche Business Ideas: How to Evaluate One Before You Commit",
+  "seoTitle": "Niche Business Ideas: How to Evaluate One",
+  "sources": [
+   {
+    "label": "U.S. Small Business Administration: Plan your business",
+    "url": "https://www.sba.gov/business-guide/plan-your-business"
+   }
+  ]
  },
  {
   "alt": "Financial charts on a screen during business forecast planning",
@@ -583,6 +680,13 @@
      "A scenario is only useful if it is tied to a trigger and a pre-agreed action. For example: if paid orders are below the downside volume for two consecutive months, pause discretionary hiring and renegotiate supplier terms; if cash is forecast to fall below one month of fixed costs, draw on arranged finance early rather than after a missed payment; if upside demand appears, add capacity only when deposits or signed orders cover the extra fixed cost.",
      "Review actuals against the assumptions sheet monthly in year one, recording why each variance happened: price, volume, cost or timing. Update the forecast and note what changed. In conclusion, strong projections do not predict the future. They make the logic testable, reveal the lowest cash point, and give decisions in advance, which is what a founder, lender or investor needs."
     ]
+   },
+   {
+    "heading": "Worked example: three scenarios, one cash line",
+    "paras": [
+     "Build the base case from drivers you can defend: customers per month, average order value, gross margin, fixed costs. For example, 80 customers at 120 average order is 9,600 revenue; at 45 percent gross margin that is 4,320 gross profit; against 3,500 fixed costs, operating profit is 820 before tax and owner pay. Then flex the drivers: the downside case cuts customers by a third, the upside adds a channel. The number to watch in every scenario is the lowest cash balance month, because businesses fail on cash timing, not on annual profit.",
+     "State assumptions beside every line so a reader can challenge them: where customer numbers come from, what margin assumes, when invoices are paid. A projection with visible assumptions is a planning tool; a projection with only totals is decoration. Update it monthly against actuals and keep the variance notes. Within a quarter, your forecast accuracy itself becomes evidence that you understand the business."
+    ]
    }
   ],
   "slug": "financial-projections-scenario-planning",
@@ -599,7 +703,19 @@
    "Profit, cash flow and the balance sheet answer different questions, and closing cash must reconcile.",
    "Base, downside and upside scenarios need triggers and actions, not just three totals."
   ],
-  "title": "Financial Projections for a Business Plan: Scenarios, Cash and Assumptions"
+  "title": "Financial Projections for a Business Plan: Scenarios, Cash and Assumptions",
+  "seoTitle": "Financial Projections for a Business Plan",
+  "metaDescription": "Financial projections for a business plan: build base, best and worst scenarios, cash flow assumptions and the numbers lenders and founders actually check.",
+  "sources": [
+   {
+    "label": "U.S. Small Business Administration: Plan your business",
+    "url": "https://www.sba.gov/business-guide/plan-your-business"
+   },
+   {
+    "label": "IRS: Small businesses and self-employed",
+    "url": "https://www.irs.gov/businesses/small-businesses-self-employed"
+   }
+  ]
  },
  {
   "alt": "Business team joining hands while discussing competitive strategy",
@@ -668,6 +784,13 @@
      "Positioning is the set of choices that makes your offer the obvious fit for a defined customer. State it in one sentence, then test it against the evidence: for commuters who cannot miss work, same-day repair with a fixed price agreed before work starts, unlike general workshops that quote after inspection. Supporting choices follow, such as booking slots before trains, text updates, common parts in stock and a clear guarantee, while low-margin work that blocks same-day capacity is refused or scheduled separately.",
      "Review the analysis when a trigger occurs: a new entrant opens, supplier terms change, a substitute improves, or win and loss reasons shift. Keep a short checklist of prices, review themes, supplier terms and lost-sale reasons. In conclusion, SWOT tells you what you bring, Five Forces tells you what the market will do to you, and positioning turns both into a decision customers can recognise."
     ]
+   },
+   {
+    "heading": "Worked example: reading a competitor without copying them",
+    "paras": [
+     "Choose three direct competitors and record observable facts only: who they target, headline offer, price presentation, review themes, channels they publish on, and how fast they respond to enquiries. Then map gaps: a segment they ignore, a complaint repeated in their reviews, a service step they make slow. Your opportunity usually sits in a gap, not in matching their strongest feature. Porter five forces then checks the structure: if buyers can switch easily and suppliers hold power, margins will be squeezed whoever wins, so your model must answer that before you enter.",
+     "Refresh the analysis quarterly with the same template so changes are visible: new entrants, price moves, review trend. Keep evidence dated and sourced from public pages, and label interpretation as interpretation. Competitive analysis is for choosing where to compete and what to refuse; if it ends with a list of features to copy, it has failed."
+    ]
    }
   ],
   "slug": "competitive-analysis-swot-five-forces",
@@ -684,7 +807,14 @@
    "Porter Five Forces examines rivalry, new entrants, substitutes, buyer power and supplier power.",
    "Analysis is finished only when it produces positioning choices and things you will not compete on."
   ],
-  "title": "Competitive Analysis for Small Business: SWOT and Porter Five Forces"
+  "title": "Competitive Analysis for Small Business: SWOT and Porter Five Forces",
+  "seoTitle": "Competitive Analysis: SWOT and Porter Five Forces",
+  "sources": [
+   {
+    "label": "U.S. Small Business Administration: Market research and competitive analysis",
+    "url": "https://www.sba.gov/business-guide/plan-your-business/market-research-competitive-analysis"
+   }
+  ]
  },
  {
   "alt": "Abstract artificial intelligence artwork representing an AI agent workflow for a small business",
@@ -753,6 +883,13 @@
      "Checklist: pick one task with a clear owner and a measurable outcome; write down allowed tools, data and actions, plus actions that are always forbidden; connect read only access first; test with real but low risk examples, including ambiguous and hostile inputs; review logs daily at first; set cost and step caps; and define how to pause the agent and fall back to the manual process.",
      "In conclusion, AI agents for small business are most useful as supervised assistants for narrow, checkable work, not as unsupervised substitutes for staff judgement. The businesses that benefit will be those that define boundaries before granting access, keep approval for irreversible actions, and expand one proven task at a time. If you cannot explain what the agent may do, what it must never do and who checks it, it is not ready to act."
     ]
+   },
+   {
+    "heading": "Worked example: one safe first agent",
+    "paras": [
+     "Start with a narrow, reversible task such as drafting replies to common enquiries from your own help documents, with a human approving every send. Define the boundaries in writing: which sources it may use, what it must never promise, when it must hand over to a person. Measure before and after: minutes per reply, correction rate, customer satisfaction. If corrections stay high, the source documents are probably unclear, and fixing them helps humans too. Expand scope only when the approval queue shows the agent is consistently right.",
+     "Keep data discipline from day one: no customer passwords, payment details or sensitive personal data in prompts, and check the provider terms on training and retention before connecting real business data. Log agent actions so mistakes are traceable. An AI agent is a junior employee with perfect memory and no judgement; supervise it like one, and it can genuinely save hours."
+    ]
    }
   ],
   "slug": "ai-agents-for-small-business",
@@ -769,7 +906,18 @@
    "Limit tools, permissions, data and spend, and treat outside content as untrusted.",
    "Keep human approval for payments, deletions, contracts, bulk messages and bank changes."
   ],
-  "title": "AI Agents for Small Business: Narrow Tasks, Human Approval, Real Limits"
+  "title": "AI Agents for Small Business: Narrow Tasks, Human Approval, Real Limits",
+  "seoTitle": "AI Agents for Small Business: Tasks and Limits",
+  "sources": [
+   {
+    "label": "NIST: Artificial Intelligence",
+    "url": "https://www.nist.gov/artificial-intelligence"
+   },
+   {
+    "label": "CISA: Cybersecurity",
+    "url": "https://www.cisa.gov/cybersecurity"
+   }
+  ]
  },
  {
   "alt": "Cybersecurity lock and circuit imagery representing protection for small business accounts and devices",
@@ -838,6 +986,13 @@
      "Write a one page incident plan before you need it: who leads, who deputises, how to disconnect affected devices, how to contact your bank, insurer, IT provider and key suppliers, and how the business keeps operating if systems are down. Keep printed contact details offline, note where backups and recovery codes are stored, and practise the plan with a short tabletop exercise.",
      "In conclusion, this small business cybersecurity checklist works in order: inventory first, then MFA and unique passwords, automatic updates, tested offline backups, least privilege, payment verification and a rehearsed incident plan. None of it requires enterprise software, but all of it requires an owner and a review date. Put the checklist on a calendar, repeat it when staff or systems change, and check local reporting duties in your jurisdiction. Review it quarterly, assign each item to a named person, and record completion dates so gaps are visible rather than assumed away."
     ]
+   },
+   {
+    "heading": "Worked example: the one-hour account lockdown",
+    "paras": [
+     "List every account that can move money, reset other passwords, or reach customer data: email, banking, accounting, domain registrar, social profiles. Turn on multi-factor authentication for each, starting with email because it resets everything else. Replace reused passwords with unique ones from a password manager. Check recovery emails and phone numbers are current, remove access for former staff and old contractors, and turn on login alerts. This single hour closes the routes behind most small business account takeovers.",
+     "Then test your backups by restoring one file, because an untested backup is a hope, not a control. Keep devices updated automatically, and agree a simple incident plan: who to call, how to reach the bank, where backups live, and how you would tell customers. Write it on one page and keep a printed copy. Calm, rehearsed steps beat panic and improvisation on the worst day."
+    ]
    }
   ],
   "slug": "small-business-cybersecurity-checklist",
@@ -855,6 +1010,18 @@
    "Enable automatic updates, encrypt devices and retire unsupported equipment.",
    "Keep tested backups with an offline copy, verify payments and rehearse an incident plan."
   ],
-  "title": "Small Business Cybersecurity Checklist: Accounts, Devices, Backups and Response"
+  "title": "Small Business Cybersecurity Checklist: Accounts, Devices, Backups and Response",
+  "seoTitle": "Small Business Cybersecurity Checklist",
+  "metaDescription": "Small business cybersecurity checklist: secure accounts, devices and backups, train staff against phishing and plan your response before an incident.",
+  "sources": [
+   {
+    "label": "CISA: Cybersecurity",
+    "url": "https://www.cisa.gov/cybersecurity"
+   },
+   {
+    "label": "NIST: Cybersecurity Framework",
+    "url": "https://www.nist.gov/cyberframework"
+   }
+  ]
  }
 ]

@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /studio/
+Disallow: /saved/
 Sitemap: https://business-entrepreneurship.vercel.app/sitemap.xml

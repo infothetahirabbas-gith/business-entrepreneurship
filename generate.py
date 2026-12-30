@@ -118,23 +118,30 @@ def footer():
 </div><p class="muted" style="margin-top:30px">Copyright 2026 Business &amp; Entrepreneurship. Educational content only. Images via Unsplash, credited on article pages.</p></div></footer>
 <button class="btn to-top" data-to-top aria-label="Back to top">Top</button>
 <script src="/assets/app.js" defer></script>'''
-def page(path,title,desc,body,schema=None,og_image=None):
+DEFAULT_OG=img("photo-1486406146926-c627a92ad1ab",1200)
+def page(path,title,desc,body,schema=None,og_image=None,og_type="website",robots=None,published=None,updated=None):
  schema_html=""
  if schema: schema_html=f'<script type="application/ld+json">{json.dumps(schema)}</script>'
+ og_image=og_image or DEFAULT_OG
+ if len(desc)>165:
+  cut=desc[:165]; dot=cut.rfind(". ")
+  desc=cut[:dot+1] if dot>90 else cut.rsplit(" ",1)[0]
  return f'''<!DOCTYPE html><html lang="en" data-theme="dark"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{esc(canonical(path))}">
-<meta property="og:type" content="website"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{esc(canonical(path))}">
-{('<meta property="og:image" content="'+esc(og_image)+'">') if og_image else ''}
-<meta name="twitter:card" content="summary_large_image">
+{('<meta name="robots" content="'+esc(robots)+'">') if robots else ''}
+<meta property="og:type" content="{esc(og_type)}"><meta property="og:site_name" content="{esc(SITE)}"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{esc(canonical(path))}">
+<meta property="og:image" content="{esc(og_image)}">
+{('<meta property="article:published_time" content="'+esc(published)+'">') if published else ''}{('<meta property="article:modified_time" content="'+esc(updated)+'">') if updated else ''}
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(title)}"><meta name="twitter:description" content="{esc(desc)}"><meta name="twitter:image" content="{esc(og_image)}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="manifest" href="/manifest.webmanifest">
 <link rel="preconnect" href="https://images.unsplash.com"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css">{schema_html}</head>
 <body>{header()}<main id="main">{body}</main>{footer()}</body></html>'''
 def card(a,cls=""):
- return f'''<article class="card reveal {cls}"><a href="{a['url']}"><img loading="lazy" src="{a['image']}" alt="{esc(a['alt'])}"></a><div class="pad">
+ return f'''<article class="card reveal {cls}"><a href="{a['url']}"><img loading="lazy" width="800" height="500" src="{a['image']}" alt="{esc(a['alt'])}"></a><div class="pad">
 <a class="tag" href="/business/{a['category']}/">{esc(a['categoryName'])}</a>
 <h3><a href="{a['url']}">{esc(a['title'])}</a></h3><p class="muted">{esc(a['excerpt'])}</p>
 <div class="meta"><span>Editorial Team</span><span>{a['date']}</span><span>{a['reading']} min read</span></div></div></article>'''
@@ -160,7 +167,7 @@ def homepage():
 <p class="lead">Practical guides, honest analysis and working tools for founders and owners: starting, marketing, finance, leadership and growth, explained without hype or invented numbers.</p>
 <p><a class="btn" href="/business/">Explore Business Guides</a> <a class="btn ghost" href="/articles/">Latest Articles</a></p>
 <form data-search-form role="search" style="margin-top:22px;max-width:520px"><label for="hero-search">Search {len(ARTS)} guides</label><input id="hero-search" type="search" placeholder="Try cash flow, validation, pricing"></form>
-</div><figure class="hero-img" style="margin:0"><a href="{hero_art['url']}"><img src="{img('photo-1486406146926-c627a92ad1ab',1200)}" alt="Modern commercial buildings viewed from below"></a>
+</div><figure class="hero-img" style="margin:0"><a href="{hero_art['url']}"><img fetchpriority="high" width="1200" height="675" src="{img('photo-1486406146926-c627a92ad1ab',1200)}" alt="Modern commercial buildings viewed from below"></a>
 <figcaption style="padding:16px 20px"><span class="tag">Featured Story</span><h2 style="margin:6px 0"><a href="{hero_art['url']}">{esc(hero_art['title'])}</a></h2><p class="muted" style="margin:0">{esc(hero_art['excerpt'])}</p></figcaption></figure>
 </div></section>
 {section("Featured","Featured Business Stories","Editor-selected starting points across launch, fit, money and brand.",'<div class="featured">'+"".join(card(a) for a in featured[:3])+'</div>')}
@@ -183,7 +190,7 @@ def homepage():
  schema={"@context":"https://schema.org","@graph":[
   {"@type":"Organization","name":SITE,"url":canonical("/"),"logo":canonical("/favicon.svg")},
   {"@type":"WebSite","name":SITE,"url":canonical("/"),"potentialAction":{"@type":"SearchAction","target":canonical("/search/")+"?q={query}","query-input":"required name=query"}}]}
- write("/index.html",page("/","Business & Entrepreneurship | Build Smarter. Think Bigger. Grow Better.","Practical business guides, category hubs, calculators and honest analysis for founders and owners. Starting, startups, marketing, finance, leadership and growth.",body,schema,img('photo-1486406146926-c627a92ad1ab',1200)))
+ write("/index.html",page("/","Business & Entrepreneurship | Build Smarter, Grow Better","Practical business guides, category hubs, calculators and honest analysis for founders and owners. Starting, startups, marketing, finance, leadership and growth.",body,schema,img('photo-1486406146926-c627a92ad1ab',1200)))
 
 def hub(c):
  slug,name,desc,intro,subs,pid,alt=c
@@ -196,7 +203,7 @@ def hub(c):
        (f"How do I use the {name} guides?","Start with the featured guide, then follow subtopic links and related categories. Use the calculators and checklists in Resources to apply the ideas to your own numbers.")]
  body=f'''<div class="wrap"><nav class="bread" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/business/">Business</a> / {esc(name)}</nav>
 <section class="hub-hero"><span class="eyebrow">Category Hub</span><h1>{esc(name)}</h1><p class="muted" style="font-size:19px;max-width:820px">{esc(intro)}</p>
-<img src="{img(pid,1400)}" alt="{esc(alt)}"><p class="meta" style="margin-top:8px"><span>Image: Unsplash</span><span>{len(arts)} published guide(s) in this hub</span></p></section>
+<img fetchpriority="high" width="1400" height="788" src="{img(pid,1400)}" alt="{esc(alt)}"><p class="meta" style="margin-top:8px"><span>Image: Unsplash</span><span>{len(arts)} published guide(s) in this hub</span></p></section>
 <section class="block" style="padding-top:10px"><div class="sec-head"><div><span class="eyebrow">Featured</span><h2>Start Here</h2></div></div><div class="grid g2">{feat}
 <div class="card"><div class="pad"><span class="tag">Subtopics</span><h3>Explore Subtopics</h3><div class="chips">{"".join(f'<a class="chip" href="/search/?q={esc(s)}">{esc(s)}</a>' for s in subs)}</div>
 <p class="muted">Subtopic links run a live search across the library, so results grow as we publish.</p>
@@ -205,23 +212,24 @@ def hub(c):
 <section class="block alt"><div class="wrap"><div class="sec-head"><div><span class="eyebrow">Related</span><h2>Related Categories</h2></div></div>
 <div class="grid g4">{"".join(f'<article class="card"><div class="pad"><h3><a href="/business/{r[0]}/">{esc(r[1])}</a></h3><p class="muted">{esc(r[2])}</p></div></article>' for r in related)}</div></div></section>
 <section class="block"><div class="wrap"><h2 class="serif" style="font-size:36px">{esc(name)} FAQs</h2>
-{"".join(f'<details><summary>{esc(q)}</summary><p class="muted">{esc(a)}</p></details>' for q,a in faqs)}
+{"".join(f'<details class="faq"><summary>{esc(q)}</summary><p class="muted">{esc(a)}</p></details>' for q,a in faqs)}
 <div class="adslot">Advertisement placeholder. AdSense is not connected yet, no ads are served here. This slot is configurable once the publisher provides an AdSense ID.</div>
 </div></section></div>'''
  schema={"@context":"https://schema.org","@graph":[
   {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":canonical("/")},{"@type":"ListItem","position":2,"name":"Business","item":canonical("/business/")},{"@type":"ListItem","position":3,"name":name,"item":canonical(f"/business/{slug}/")}]},
   {"@type":"CollectionPage","name":name,"description":desc,"url":canonical(f"/business/{slug}/")}]}
- write(f"/business/{slug}/index.html",page(f"/business/{slug}/",f"{name} Guides | {SITE}",desc+" "+intro[:110],body,schema,img(pid,1200)))
+ write(f"/business/{slug}/index.html",page(f"/business/{slug}/",f"{name} Guides | {SITE}" if len(name)+len(SITE)+9<=65 else f"{name} Guides",desc+" "+intro[:110],body,schema,img(pid,1200)))
 
 def business_index():
  cats='<div class="grid g4">'+"".join(f'<article class="card cat-card"><img loading="lazy" src="{img(c[5],700)}" alt="{esc(c[6])}"><div class="pad"><h3><a href="/business/{c[0]}/">{esc(c[1])}</a></h3><p class="muted">{esc(c[2])}</p><div class="meta"><span>{sum(1 for a in ARTS if a["category"]==c[0])} article(s)</span></div></div></article>' for c in CATS)+'</div>'
  body=f'<div class="wrap"><nav class="bread"><a href="/">Home</a> / Business</nav><section class="hub-hero"><span class="eyebrow">All Categories</span><h1>Business Categories</h1><p class="muted" style="font-size:19px">Twenty hubs covering the full founder journey, from first idea to scaling and leadership.</p></section>{cats}</div>'
- write("/business/index.html",page("/business/","All 20 Business Categories | "+SITE,"Explore all 20 Business & Entrepreneurship category hubs, from starting a business to case studies.",body))
+ schema={"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","name":"All 20 Business Categories","url":canonical("/business/")},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":canonical("/")},{"@type":"ListItem","position":2,"name":"Business","item":canonical("/business/")}]}]}
+ write("/business/index.html",page("/business/","All 20 Business Categories | "+SITE,"Explore all 20 Business & Entrepreneurship category hubs, from starting a business to case studies.",body,schema))
 
 def article_page(a,idx):
  cat=CAT[a["category"]]
  toc="".join(f'<li><a href="#s{i}">{esc(s["heading"])}</a></li>' for i,s in enumerate(a["sections"]))
- toc+='<li><a href="#faqs">Frequently Asked Questions</a></li><li><a href="#apply-it">Apply It With Our Tools</a></li>'
+ toc+='<li><a href="#faqs">Frequently Asked Questions</a></li>'+('<li><a href="#sources">Official Sources and Further Reading</a></li>' if a.get("sources") else '')+'<li><a href="#apply-it">Apply It With Our Tools</a></li>'
  sections=""
  for i,s in enumerate(a["sections"]):
   sections+=f'<h2 id="s{i}">{esc(s["heading"])}</h2>'+"".join(f"<p>{esc(p)}</p>" for p in s["paras"])
@@ -229,10 +237,12 @@ def article_page(a,idx):
    sections+='<div class="callout"><strong>Important note:</strong> This guide is general business education. Tax, legal and finance rules vary by country and state, so confirm decisions with qualified local professionals and official sources.</div>'
   if i==2:
    sections+='<div class="adslot">Advertisement placeholder. AdSense is not connected yet, no ads are served here.</div>'
+ sources=a.get("sources") or []
+ sources_html=('<h2 id="sources">Official Sources and Further Reading</h2><ul>'+"".join(f'<li><a href="{esc(x["url"])}" rel="noopener" target="_blank">{esc(x["label"])}</a></li>' for x in sources)+'</ul>') if sources else ''
  related=[x for x in ARTS if x["category"]==a["category"] and x["slug"]!=a["slug"]][:3]
  if len(related)<3: related+= [x for x in ARTS if x not in related and x["slug"]!=a["slug"]][:3-len(related)]
  prev_a=ARTS[idx-1] if idx>0 else None; next_a=ARTS[idx+1] if idx+1<len(ARTS) else None
- faqs="".join(f'<details><summary>{esc(f["q"])}</summary><p class="muted">{esc(f["a"])}</p></details>' for f in a.get("faqs",[]))
+ faqs="".join(f'<details class="faq"><summary>{esc(f["q"])}</summary><p class="muted">{esc(f["a"])}</p></details>' for f in a.get("faqs",[]))
  body=f'''<div class="wrap"><nav class="bread" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/business/{a['category']}/">{esc(a['categoryName'])}</a> / {esc(a['title'])}</nav>
 <div class="article-layout"><aside class="toc"><details class="toc-dropdown"><summary>Table of Contents <span class="toc-arrow" aria-hidden="true">&#9662;</span></summary><nav aria-label="Table of contents"><ul>{toc}</ul></nav></details></aside>
 <article><a class="tag" href="/business/{a['category']}/">{esc(a['categoryName'])}</a>
@@ -242,12 +252,12 @@ def article_page(a,idx):
 <p><button class="iconbtn" data-bookmark="{a['slug']}">Bookmark this article</button> <button class="iconbtn" data-copy-link>Copy link</button>
 <a class="iconbtn" href="https://twitter.com/intent/tweet?text={esc(a['title'])}" rel="noopener" target="_blank">Share on X</a>
 <a class="iconbtn" href="https://www.linkedin.com/sharing/share-offsite/?url=" rel="noopener" target="_blank">Share on LinkedIn</a></p>
-<figure style="margin:24px 0"><img src="{a['image']}" alt="{esc(a['alt'])}" style="border-radius:18px;height:420px;width:100%;object-fit:cover">
+<figure style="margin:24px 0"><img fetchpriority="high" width="1200" height="675" src="{a['image']}" alt="{esc(a['alt'])}" style="border-radius:18px;height:420px;width:100%;object-fit:cover">
 <figcaption class="meta" style="margin-top:8px"><span>{esc(a['alt'])}. Image via Unsplash.</span></figcaption></figure>
 <div class="callout"><strong>Key takeaways</strong><ul>{"".join(f"<li>{esc(t)}</li>" for t in a.get('takeaways',[]))}</ul></div>
 <div class="prose"><p>{esc(a['intro'])}</p>{sections}
 <h2 id="faqs">Frequently Asked Questions</h2>{faqs}
-<h2 id="apply-it">Apply It With Our Tools</h2><p>Turn this guide into numbers with the free <a href="/tools/">business calculators</a>, check terms in the <a href="/glossary/">glossary</a>, or work through the <a href="/resources/">planning checklists</a>.</p>
+{sources_html}<h2 id="apply-it">Apply It With Our Tools</h2><p>Turn this guide into numbers with the free <a href="/tools/">business calculators</a>, check terms in the <a href="/glossary/">glossary</a>, or work through the <a href="/resources/">planning checklists</a>.</p>
 </div>
 <div class="callout"><strong>About the author:</strong> Editorial Team, Business &amp; Entrepreneurship. We publish original educational guidance and do not invent credentials. See our <a href="/editorial-policy/">Editorial Policy</a> and <a href="/authors-contributors/">Authors page</a>.</div>
 <div data-feedback><strong>Was this guide useful?</strong> <button class="iconbtn">Yes</button> <button class="iconbtn">Needs work</button><p data-feedback-msg class="muted" role="status"></p></div>
@@ -258,15 +268,19 @@ def article_page(a,idx):
 <section class="block"><div class="wrap"><div class="newsletter"><div><h2 class="serif" style="font-size:34px">Smarter Business Insights, Delivered.</h2><p class="muted">Newsletter sending is not connected yet. Register interest and it is stored only in your browser.</p></div>
 <form data-newsletter novalidate><label>Email address<input type="email" required placeholder="you@example.com"></label><p><button class="btn">Register interest</button></p><p data-newsletter-msg class="muted" role="status"></p></form></div></div></section>
 </div>'''
+ seo_title=a.get("seoTitle") or (a["title"] if len(a["title"])+len(SITE)+3>65 else f"{a['title']} | {SITE}")
+ seo_desc=a.get("metaDescription") or a["excerpt"][:155].rsplit(" ",1)[0]
  schema={"@context":"https://schema.org","@graph":[
   {"@type":"Article","headline":a["title"],"description":a["excerpt"],"image":a["image"],"datePublished":a["date"],"dateModified":a["updated"],
    "author":{"@type":"Organization","name":"Business & Entrepreneurship Editorial Team"},"publisher":{"@type":"Organization","name":SITE},"mainEntityOfPage":canonical(a["url"])},
+  {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":f["q"],"acceptedAnswer":{"@type":"Answer","text":f["a"]}} for f in a.get("faqs",[])]},
   {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":canonical("/")},{"@type":"ListItem","position":2,"name":a["categoryName"],"item":canonical(f"/business/{a['category']}/")},{"@type":"ListItem","position":3,"name":a["title"],"item":canonical(a["url"])}]}]}
- write(a["url"]+"index.html",page(a["url"],f"{a['title']} | {SITE}",a["excerpt"][:155],body,schema,a["image"]))
+ write(a["url"]+"index.html",page(a["url"],seo_title,seo_desc,body,schema,a["image"],og_type="article",published=a["date"],updated=a["updated"]))
 
-def simple_page(path,title,desc,inner):
+def simple_page(path,title,desc,inner,robots=None):
  body=f'<div class="wrap"><nav class="bread"><a href="/">Home</a> / {esc(title)}</nav><section class="hub-hero"><h1>{esc(title)}</h1><p class="muted" style="font-size:18px;max-width:860px">{esc(desc)}</p></section>{inner}</div>'
- write(path+"index.html",page(path,f"{title} | {SITE}",desc,body))
+ schema={"@context":"https://schema.org","@graph":[{"@type":"CollectionPage" if path in ("/articles/","/glossary/","/tools/","/resources/","/explorers/") else "WebPage","name":title,"description":desc,"url":canonical(path)},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":canonical("/")},{"@type":"ListItem","position":2,"name":title,"item":canonical(path)}]}]}
+ write(path+"index.html",page(path,f"{title} | {SITE}" if len(title)+len(SITE)+3<=65 else title,desc,body,schema,robots=robots))
 
 def articles_index():
  grid='<div class="grid g3" id="all-articles">'+"".join(card(a) if i<9 else card(a).replace('<article','<article hidden',1) for i,a in enumerate(ARTS))+'</div><p style="text-align:center;margin-top:24px"><button class="btn ghost" data-load-more="all-articles">Load more articles</button></p>'
@@ -280,7 +294,7 @@ def search_page():
 <p data-search-count class="muted" role="status"></p>
 <div class="grid g3" data-search-results></div>
 <p style="text-align:center;margin-top:24px"><button class="btn ghost" data-search-more hidden>Show more results</button></p>'''
- simple_page("/search/","Search Articles","Advanced search across titles, article content, categories and tags, with live suggestions, highlighting and category filters.",inner)
+ simple_page("/search/","Search Articles","Advanced search across titles, article content, categories and tags, with live suggestions, highlighting and category filters.",inner,robots="noindex,follow")
 
 def glossary_page():
  items=""
@@ -377,7 +391,7 @@ def studio_page():
 <div><div class="tool"><h3 class="serif" style="font-size:26px">Local Drafts</h3><div data-studio-list></div>
 <p><button class="btn ghost" data-studio-export>Export drafts JSON</button></p></div>
 <div class="tool" style="margin-top:20px"><h3 class="serif" style="font-size:26px">Preview</h3><div data-studio-preview><p class="muted">Choose Preview on a draft.</p></div></div></div></div></div>'''
- simple_page("/studio/","Editorial Studio (Local)","Local draft management with real counts only. Server CMS, auth and roles are not implemented pending publisher credentials.",inner)
+ simple_page("/studio/","Editorial Studio (Local)","Local draft management with real counts only. Server CMS, auth and roles are not implemented pending publisher credentials.",inner,robots="noindex,nofollow")
 
 def legal_pages():
  for slug,(title,text) in LEGAL.items():
@@ -385,15 +399,20 @@ def legal_pages():
   simple_page(f"/{slug}/",title,f"{title} for Business & Entrepreneurship, stated honestly with no invented details.",inner)
 
 def misc():
- simple_page("/saved/","Saved Articles","Your bookmarked articles, stored only in this browser.",'<div data-saved-list><p class="muted">Loading bookmarks.</p></div>')
+ simple_page("/saved/","Saved Articles","Your bookmarked articles, stored only in this browser.",'<div data-saved-list><p class="muted">Loading bookmarks.</p></div>',robots="noindex,nofollow")
  body='<div class="wrap" style="padding:80px 22px;text-align:center"><span class="eyebrow">404</span><h1 class="serif" style="font-size:56px">Page Not Found</h1><p class="muted">That page does not exist. Try search or browse the categories.</p><p><a class="btn" href="/search/">Search articles</a> <a class="btn ghost" href="/business/">All categories</a></p></div>'
- write("/404.html",page("/404.html","Page Not Found | "+SITE,"The requested page could not be found.",body))
+ write("/404.html",page("/404.html","Page Not Found | "+SITE,"The requested page could not be found.",body,robots="noindex,follow"))
  write("/favicon.svg",'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#101722"/><rect x="4" y="4" width="56" height="56" rx="11" fill="none" stroke="#C6A15B" stroke-width="2"/><text x="32" y="43" font-family="Georgia,serif" font-size="34" fill="#C6A15B" text-anchor="middle">B</text></svg>')
  write("/manifest.webmanifest",json.dumps({"name":SITE,"short_name":"Business","start_url":"/","display":"standalone","background_color":"#101722","theme_color":"#101722","icons":[{"src":"/favicon.svg","sizes":"any","type":"image/svg+xml"}]},indent=2))
- urls=["/","/business/","/articles/","/search/","/glossary/","/tools/","/resources/","/explorers/","/studio/","/saved/"]+[f"/business/{c[0]}/" for c in CATS]+[a["url"] for a in ARTS]+[f"/{k}/" for k in LEGAL]
- sitemap='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"".join(f"<url><loc>{esc(canonical(u))}</loc><lastmod>{TODAY}</lastmod></url>\n" for u in urls)+"</urlset>\n"
+ latest=max(a["updated"] for a in ARTS)
+ dated=[("/",latest),("/business/",latest),("/articles/",latest),("/glossary/",TODAY),("/tools/",TODAY),("/resources/",TODAY),("/explorers/",TODAY)]
+ dated+=[(f"/business/{c[0]}/",max([a["updated"] for a in ARTS if a["category"]==c[0]]+[TODAY])) for c in CATS]
+ dated+=[(a["url"],a["updated"]) for a in ARTS]
+ dated+=[(f"/{k}/",TODAY) for k in LEGAL]
+ urls=[u for u,_ in dated]
+ sitemap='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"".join(f"<url><loc>{esc(canonical(u))}</loc><lastmod>{d}</lastmod></url>\n" for u,d in dated)+"</urlset>\n"
  write("/sitemap.xml",sitemap)
- write("/robots.txt",f"User-agent: *\nAllow: /\nSitemap: {canonical('/sitemap.xml')}\n")
+ write("/robots.txt",f"User-agent: *\nAllow: /\nDisallow: /studio/\nDisallow: /saved/\nSitemap: {canonical('/sitemap.xml')}\n")
  index=[{"slug":a["slug"],"title":a["title"],"excerpt":a["excerpt"],"category":a["category"],"categoryName":a["categoryName"],"tags":a.get("tags",[]),"url":a["url"],"image":a["image"],"alt":a["alt"],"reading":a["reading"],"text":(a["intro"]+" "+" ".join(p for s in a["sections"] for p in s["paras"]))[:1500]} for a in ARTS]
  write("/data/search-index.json",json.dumps(index))
  return urls
