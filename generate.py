@@ -220,7 +220,8 @@ def business_index():
 
 def article_page(a,idx):
  cat=CAT[a["category"]]
- toc="".join(f'<a href="#s{i}">{esc(s["heading"])}</a>' for i,s in enumerate(a["sections"]))
+ toc="".join(f'<li><a href="#s{i}">{esc(s["heading"])}</a></li>' for i,s in enumerate(a["sections"]))
+ toc+='<li><a href="#faqs">Frequently Asked Questions</a></li><li><a href="#apply-it">Apply It With Our Tools</a></li>'
  sections=""
  for i,s in enumerate(a["sections"]):
   sections+=f'<h2 id="s{i}">{esc(s["heading"])}</h2>'+"".join(f"<p>{esc(p)}</p>" for p in s["paras"])
@@ -233,8 +234,7 @@ def article_page(a,idx):
  prev_a=ARTS[idx-1] if idx>0 else None; next_a=ARTS[idx+1] if idx+1<len(ARTS) else None
  faqs="".join(f'<details><summary>{esc(f["q"])}</summary><p class="muted">{esc(f["a"])}</p></details>' for f in a.get("faqs",[]))
  body=f'''<div class="wrap"><nav class="bread" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/business/{a['category']}/">{esc(a['categoryName'])}</a> / {esc(a['title'])}</nav>
-<div class="article-layout"><aside class="toc"><strong>On this page</strong>{toc}
-<details style="margin-top:16px"><summary>Contents (mobile)</summary>{toc}</details></aside>
+<div class="article-layout"><aside class="toc"><details class="toc-dropdown"><summary>Table of Contents <span class="toc-arrow" aria-hidden="true">&#9662;</span></summary><nav aria-label="Table of contents"><ul>{toc}</ul></nav></details></aside>
 <article><a class="tag" href="/business/{a['category']}/">{esc(a['categoryName'])}</a>
 <h1 class="serif" style="font-size:clamp(34px,5vw,54px);margin:12px 0">{esc(a['title'])}</h1>
 <p class="muted" style="font-size:19px">{esc(a['excerpt'])}</p>
@@ -246,8 +246,8 @@ def article_page(a,idx):
 <figcaption class="meta" style="margin-top:8px"><span>{esc(a['alt'])}. Image via Unsplash.</span></figcaption></figure>
 <div class="callout"><strong>Key takeaways</strong><ul>{"".join(f"<li>{esc(t)}</li>" for t in a.get('takeaways',[]))}</ul></div>
 <div class="prose"><p>{esc(a['intro'])}</p>{sections}
-<h2>Frequently Asked Questions</h2>{faqs}
-<h2>Apply It With Our Tools</h2><p>Turn this guide into numbers with the free <a href="/tools/">business calculators</a>, check terms in the <a href="/glossary/">glossary</a>, or work through the <a href="/resources/">planning checklists</a>.</p>
+<h2 id="faqs">Frequently Asked Questions</h2>{faqs}
+<h2 id="apply-it">Apply It With Our Tools</h2><p>Turn this guide into numbers with the free <a href="/tools/">business calculators</a>, check terms in the <a href="/glossary/">glossary</a>, or work through the <a href="/resources/">planning checklists</a>.</p>
 </div>
 <div class="callout"><strong>About the author:</strong> Editorial Team, Business &amp; Entrepreneurship. We publish original educational guidance and do not invent credentials. See our <a href="/editorial-policy/">Editorial Policy</a> and <a href="/authors-contributors/">Authors page</a>.</div>
 <div data-feedback><strong>Was this guide useful?</strong> <button class="iconbtn">Yes</button> <button class="iconbtn">Needs work</button><p data-feedback-msg class="muted" role="status"></p></div>
