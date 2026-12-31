@@ -16,12 +16,12 @@
     "q": "How much money do I need to start?"
    },
    {
-    "q": "Should I register my business before I have customers?",
-    "a": "Usually test first. Registration, licences and insurance create costs and duties, so prove that real customers will pay before you file, unless your jurisdiction or a contract requires registration earlier. Get qualified local advice for your situation."
+    "a": "Usually test first. Registration, licences and insurance create costs and duties, so prove that real customers will pay before you file, unless your jurisdiction or a contract requires registration earlier. Get qualified local advice for your situation.",
+    "q": "Should I register my business before I have customers?"
    },
    {
-    "q": "How much money should I set aside before starting?",
-    "a": "List one-off startup costs and monthly running costs, then hold a cushion for slow early months. The exact cushion depends on your costs and how fast customers pay, so build it from your own numbers rather than a generic rule."
+    "a": "List one-off startup costs and monthly running costs, then hold a cushion for slow early months. The exact cushion depends on your costs and how fast customers pay, so build it from your own numbers rather than a generic rule.",
+    "q": "How much money should I set aside before starting?"
    }
   ],
   "intro": "Starting a business feels complex because many tasks compete for attention at once. A practical approach is to work in sequence: understand a specific customer problem, test whether people will pay for your solution, set up the legal and money basics for your jurisdiction, and only then invest heavily in branding, stock or premises. This order protects your time and cash while you learn what the market actually wants.",
@@ -62,6 +62,7 @@
     ]
    },
    {
+    "example": "Illustrative only: a home cleaning founder tests demand with 10 paid trial cleans at a set price, lists monthly costs of 300 for supplies, insurance and travel, and needs 15 regular cleans a month to cover costs and pay herself a basic wage. Those trial bookings, not the logo, are the signal to register.",
     "heading": "Decision checklist: are you ready to register, or should you test more?",
     "paras": [
      "Registering feels like progress, but it creates fixed costs and filing duties. Use the table to decide honestly. If most answers sit in the test-more column, spend two more weeks on customer conversations and a small paid trial before you file anything. If most sit in the ready column, register, open a separate business bank account, and keep records from day one. The U.S. Small Business Administration sets out the same order in its official 10-step guide: market research and a plan come before registration, tax IDs and licences. Rules differ outside the USA, so treat the sequence as a checklist and confirm each legal step where you live."
@@ -99,11 +100,20 @@
        "No plan beyond launching a website"
       ]
      ]
-    },
-    "example": "Illustrative only: a home cleaning founder tests demand with 10 paid trial cleans at a set price, lists monthly costs of 300 for supplies, insurance and travel, and needs 15 regular cleans a month to cover costs and pay herself a basic wage. Those trial bookings, not the logo, are the signal to register."
+    }
    }
   ],
   "slug": "how-to-start-a-business",
+  "sources": [
+   {
+    "label": "U.S. Small Business Administration, Business Guide: 10 steps to start your business (official)",
+    "url": "https://legacy.sba.gov/business-guide/10-steps-start-your-business"
+   },
+   {
+    "label": "U.S. Small Business Administration, Business Guide (official)",
+    "url": "https://legacy.sba.gov/business-guide"
+   }
+  ],
   "tags": [
    "start a business",
    "business basics",
@@ -117,16 +127,6 @@
    "Set up legal and payment basics for your jurisdiction, then improve from customer feedback."
   ],
   "title": "How to Start a Business: A Practical Step by Step Guide",
-  "sources": [
-   {
-    "label": "U.S. Small Business Administration, Business Guide: 10 steps to start your business (official)",
-    "url": "https://legacy.sba.gov/business-guide/10-steps-start-your-business"
-   },
-   {
-    "label": "U.S. Small Business Administration, Business Guide (official)",
-    "url": "https://legacy.sba.gov/business-guide"
-   }
-  ],
   "updated": "2026-12-31"
  },
  {
@@ -146,12 +146,12 @@
     "q": "How do I know if an idea will work in my town?"
    },
    {
-    "q": "What is the best small business to start with little money?",
-    "a": "Service ideas that use skills and tools you already own usually need the least cash, because you sell time and expertise before buying stock or renting space. The best choice still depends on local demand, so test with paid trials first."
+    "a": "Service ideas that use skills and tools you already own usually need the least cash, because you sell time and expertise before buying stock or renting space. The best choice still depends on local demand, so test with paid trials first.",
+    "q": "What is the best small business to start with little money?"
    },
    {
-    "q": "How do I know if a business idea is good?",
-    "a": "Real customers pay, return and refer others at a price that covers your costs and time. Score the idea on demand, advantage, startup cost, weekly delivery and repeat income, then run a small paid test before committing serious money."
+    "a": "Real customers pay, return and refer others at a price that covers your costs and time. Score the idea on demand, advantage, startup cost, weekly delivery and repeat income, then run a small paid test before committing serious money.",
+    "q": "How do I know if a business idea is good?"
    }
   ],
   "intro": "A good small business idea is not just something that sounds popular. It must match skills you can deliver, customers you can reach and costs you can carry while demand grows. The ideas below are grouped by type so you can compare them fairly. None of them guarantees income. Treat each one as a hypothesis to research, price and test with real customers in your area.",
@@ -192,6 +192,7 @@
     ]
    },
    {
+    "example": "Illustrative only: mobile car detailing scores 5 on paying customers and startup cost for a founder who owns a van and pressure washer, but 2 on repeat income until monthly plans exist. The test is selling 10 monthly plans, not buying more equipment.",
     "heading": "Score any idea in 15 minutes before you spend",
     "paras": [
      "A long list of ideas helps nobody until you score them the same way. Give each idea 1 to 5 on the five rows below. Drop ideas that score low on paying customers or delivery, however exciting they sound. Keep the top two and test them with real offers. This keeps you honest: an idea you love but cannot deliver weekly will lose to a plainer idea customers already pay for."
@@ -229,11 +230,16 @@
        "Every sale starts from zero"
       ]
      ]
-    },
-    "example": "Illustrative only: mobile car detailing scores 5 on paying customers and startup cost for a founder who owns a van and pressure washer, but 2 on repeat income until monthly plans exist. The test is selling 10 monthly plans, not buying more equipment."
+    }
    }
   ],
   "slug": "small-business-ideas",
+  "sources": [
+   {
+    "label": "U.S. Small Business Administration, Business Guide (official)",
+    "url": "https://legacy.sba.gov/business-guide"
+   }
+  ],
   "tags": [
    "business ideas",
    "small business",
@@ -247,12 +253,6 @@
    "Start narrow, measure paid results, and revise based on evidence."
   ],
   "title": "25 Small Business Ideas You Can Research and Test",
-  "sources": [
-   {
-    "label": "U.S. Small Business Administration, Business Guide (official)",
-    "url": "https://legacy.sba.gov/business-guide"
-   }
-  ],
   "updated": "2026-12-31"
  },
  {
@@ -270,9 +270,22 @@
    {
     "a": "Review key numbers monthly in the early stage and revise assumptions when customer evidence or costs change.",
     "q": "How often should I update the plan?"
+   },
+   {
+    "a": "Who you serve, what you sell, why customers will choose you, what it costs to start and run, and how the first customers arrive. A reader who stops after page one should still understand the business.",
+    "q": "What should the first page of a business plan say?"
+   },
+   {
+    "a": "Start-up costs, monthly fixed costs, price and direct cost per sale, expected sales volume, and a month-by-month cash view for the first year. Profit without cash timing hides the most common early failure.",
+    "q": "What numbers must every plan include?"
+   },
+   {
+    "a": "They test whether repayments survive a bad quarter: conservative sales, realistic costs, owner contribution, and evidence of demand. Optimistic forecasts without evidence weaken, not strengthen, an application.",
+    "q": "How do lenders read a business plan?"
    }
   ],
   "intro": "A useful business plan is a decision tool, not a document written once and forgotten. It explains who you serve, what you sell, how customers find you, how work gets delivered and whether the numbers can support the business. Whether you need finance or not, a clear plan helps you spot weak assumptions early and choose priorities when time and money are limited.",
+  "metaDescription": "Write a business plan that guides real decisions: customer, offer, marketing, operations, honest numbers, a decision table and a worked cash example.",
   "sections": [
    {
     "heading": "Start with the customer, problem and offer",
@@ -308,9 +321,66 @@
      "Prepare a simple forecast with setup costs, monthly fixed costs, price per sale, variable cost per sale and expected sales volume. Show a cautious case as well as your target case. Pay attention to cash flow timing, because profitable work can still strain cash if customers pay late while suppliers must be paid early.",
      "Finish with milestones for the next ninety days and a monthly review habit. Compare actual enquiries, sales, costs and cash against the plan, then update assumptions. A plan that changes as you learn is doing its job. Keep the main document concise and put detailed calculations in an appendix or spreadsheet."
     ]
+   },
+   {
+    "example": "Illustrative example only: a founder expects 40 sales a month at 50 currency units each, so 2,000 in revenue. Direct costs are 18 per sale (720), fixed costs 900, leaving 380 before tax and owner pay. If sales slip to 25, revenue is 1,250, direct costs 450, fixed costs still 900, and the month loses 100. The plan's job is to show that swing before a lease is signed.",
+    "heading": "Which plan format fits your situation?",
+    "paras": [
+     "A one-page plan suits a simple, self-funded start where the main job is focus. A fuller plan earns its keep when you need finance, partners, premises or staff, because other people must test your assumptions. Choose the shortest format that answers the questions your next decision depends on, then expand only the sections evidence shows are weak."
+    ],
+    "table": {
+     "head": [
+      "Situation",
+      "Plan format",
+      "Must include",
+      "Review rhythm"
+     ],
+     "rows": [
+      [
+       "Self-funded, simple offer",
+       "One-page plan",
+       "Customer, offer, price, first marketing steps, monthly costs",
+       "Monthly"
+      ],
+      [
+       "Bank or investor finance",
+       "Full plan with forecasts",
+       "Market evidence, operations, 12-month cash forecast, risks",
+       "Monthly, and before each drawdown"
+      ],
+      [
+       "Premises or hiring",
+       "Full plan plus break-even",
+       "Fixed costs, break-even sales, staffing plan, lease terms",
+       "Monthly against actuals"
+      ],
+      [
+       "Existing business, new direction",
+       "Section update, not a rewrite",
+       "Changed assumptions, test results, revised numbers",
+       "At each test milestone"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Locality: registration, tax and licences differ by country",
+    "paras": [
+     "This guide is written for founders in the United States, United Kingdom, Canada and Australia, and the plan structure travels well, but the compliance sections do not. In the United States, registration and licences are largely state and local matters, with federal tax handled through the IRS. In the United Kingdom, most founders register with Companies House for a limited company or with HMRC as a sole trader. Canada splits responsibilities between federal and provincial governments, and Australia uses a national business register with state licences on top. Name your jurisdiction in the plan, list the exact registrations your activity needs, and verify them on the official source for that place before you trade."
+    ]
    }
   ],
   "slug": "how-to-write-a-business-plan",
+  "sources": [
+   {
+    "label": "U.S. Small Business Administration: Write your business plan",
+    "url": "https://www.sba.gov/business-guide/plan-your-business/write-your-business-plan"
+   },
+   {
+    "label": "GOV.UK: Set up a business",
+    "url": "https://www.gov.uk/set-up-business"
+   }
+  ],
   "tags": [
    "business plan",
    "planning",
@@ -323,7 +393,8 @@
    "Give marketing and operations owners, steps and measures.",
    "Forecast cautiously, watch cash timing, and review monthly."
   ],
-  "title": "How to Write a Business Plan That Guides Real Decisions"
+  "title": "How to Write a Business Plan That Guides Real Decisions",
+  "updated": "2026-12-31"
  },
  {
   "category": "entrepreneurship",
@@ -340,9 +411,22 @@
    {
     "a": "No. Effective founders usually reduce risk through small tests, staged spending and evidence before major commitments.",
     "q": "Do entrepreneurs need to take big risks?"
+   },
+   {
+    "a": "Often yes, when they find clients, price risk, build systems and create value beyond selling hours. The label matters less than whether the work builds an asset or only trades time.",
+    "q": "Is a freelancer an entrepreneur?"
+   },
+   {
+    "a": "An inventor creates something new. An entrepreneur organises customers, money and delivery around an opportunity, which may use existing technology in a new market or model.",
+    "q": "What is the difference between an entrepreneur and an inventor?"
+   },
+   {
+    "a": "It depends on the model, not on ambition. Service and digital businesses can test demand for very little, while premises, stock and regulated activities need real capital. Test before heavy spending either way.",
+    "q": "How much money do you need to start?"
    }
   ],
   "intro": "Entrepreneurship is the process of identifying an opportunity, organising resources and building a venture that creates value for customers while carrying uncertainty. It is broader than simply owning a small business, although the two often overlap. Entrepreneurs test assumptions, adapt when evidence changes and accept that income, workload and outcomes are less predictable than in many employed roles.",
+  "metaDescription": "Entrepreneurship explained plainly: definition, skills, trade-offs, how it differs from owning a small business, and how to develop without hype.",
   "sections": [
    {
     "heading": "A working definition",
@@ -378,9 +462,66 @@
      "Start with small experiments that produce real feedback. Sell a pilot, run a workshop, build a prototype or offer a limited service. After each test, record what you expected, what happened and what you will change. This habit builds judgement faster than reading alone, because your decisions meet real customer behaviour.",
      "Learn from other founders, but filter advice through your market and stage. A tactic that worked for a funded technology company may not suit a local service. Build a network of peers, mentors and professional advisers you can question honestly. Over time, consistent testing and reflection matter more than a single bold leap."
     ]
+   },
+   {
+    "example": "Illustrative example only: two bakers each invest 20,000 currency units. One opens a neighbourhood shop aiming for 3,000 a month in owner income. The other builds a wholesale brand aiming to supply 200 shops in three years. Same craft, different entrepreneurship: the first optimises income and control, the second growth and systems, and judging either by the other's scoreboard misleads.",
+    "heading": "Entrepreneur, owner, founder: which are you?",
+    "paras": [
+     "The labels matter because they set expectations for growth, funding and your own role. An owner-operator builds a business that pays them well and serves a local or niche market. A startup founder builds something designed to grow fast and repeatably, usually with outside capital. An entrepreneur can be either, or can build inside an existing company. None is the senior version of the others."
+    ],
+    "table": {
+     "head": [
+      "Path",
+      "Growth aim",
+      "Typical funding",
+      "Success looks like"
+     ],
+     "rows": [
+      [
+       "Small business owner",
+       "Steady, profitable, local or niche",
+       "Savings, bank debt, cash flow",
+       "Owner income, loyal customers, control"
+      ],
+      [
+       "Startup founder",
+       "Fast, repeatable, scalable",
+       "Angel and venture equity",
+       "Market share, valuation, eventual exit or scale"
+      ],
+      [
+       "Entrepreneur in a company",
+       "New products or units inside a firm",
+       "Employer budget",
+       "Adoption, revenue, promotion of the venture"
+      ],
+      [
+       "Social entrepreneur",
+       "Impact first, revenue to sustain it",
+       "Grants, contracts, trading income",
+       "Measured outcomes plus financial survival"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Locality: support and rules where you live",
+    "paras": [
+     "Entrepreneurship support is local. In the United States, the Small Business Administration and its local partners offer free mentoring and loan programmes. In the United Kingdom, GOV.UK routes founders to start-up loans, local growth hubs and registration through Companies House or HMRC. Canada and Australia run federal and provincial or state programmes with their own eligibility rules. Tax, employment and licensing law also differ, so treat any general guide, including this one, as a map and verify the rules for your city and country on official sources."
+    ]
    }
   ],
   "slug": "what-is-entrepreneurship",
+  "sources": [
+   {
+    "label": "U.S. Small Business Administration: Business guide",
+    "url": "https://www.sba.gov/business-guide"
+   },
+   {
+    "label": "GOV.UK: Set up a business",
+    "url": "https://www.gov.uk/set-up-business"
+   }
+  ],
   "tags": [
    "entrepreneurship",
    "founder skills",
@@ -392,7 +533,8 @@
    "Customer insight, communication and financial literacy are core skills.",
    "Reduce risk with tests and staged spending; results are never guaranteed."
   ],
-  "title": "What Is Entrepreneurship? Meaning, Skills and Real Trade-offs"
+  "title": "What Is Entrepreneurship? Meaning, Skills and Real Trade-offs",
+  "updated": "2026-12-31"
  },
  {
   "category": "starting-a-business",
@@ -411,12 +553,12 @@
     "q": "What if people like the idea but will not pay?"
    },
    {
-    "q": "How many customers do I need to validate an idea?",
-    "a": "There is no magic number. A small group of paying customers who return and refer is stronger evidence than a large list of free signups. Keep testing until the pattern repeats with people who do not know you."
+    "a": "There is no magic number. A small group of paying customers who return and refer is stronger evidence than a large list of free signups. Keep testing until the pattern repeats with people who do not know you.",
+    "q": "How many customers do I need to validate an idea?"
    },
    {
-    "q": "What if people like my idea but will not pay?",
-    "a": "Change one variable at a time: the audience, the offer, the price or the packaging. If the right audience still will not pay after clear offers, the idea needs a new shape or a pause, not more building."
+    "a": "Change one variable at a time: the audience, the offer, the price or the packaging. If the right audience still will not pay after clear offers, the idea needs a new shape or a pause, not more building.",
+    "q": "What if people like my idea but will not pay?"
    }
   ],
   "intro": "Validation means gathering evidence that a specific group of customers has a problem worth paying to solve, and that your proposed solution is attractive at a workable price. It is not asking friends whether they like your idea. Done well, validation saves money by exposing weak assumptions while changes are still cheap, and it gives you language from customers that improves your offer.",
@@ -457,6 +599,7 @@
     ]
    },
    {
+    "example": "Illustrative only: 200 survey yes answers and zero deposits is weaker evidence than 8 paid trials from 30 people you approached. Count paid behaviour, not praise.",
     "heading": "Validation ladder: what counts as evidence",
     "paras": [
      "Not all feedback is equal. Compliments cost the giver nothing, so they prove almost nothing. Money, time and introductions cost something, so they prove more. Climb the ladder in order and do not skip to building because step one felt good. Stop and rethink if people will not move past step two after honest attempts with the right audience."
@@ -494,11 +637,16 @@
        "Customers trust you with their reputation"
       ]
      ]
-    },
-    "example": "Illustrative only: 200 survey yes answers and zero deposits is weaker evidence than 8 paid trials from 30 people you approached. Count paid behaviour, not praise."
+    }
    }
   ],
   "slug": "how-to-validate-a-business-idea",
+  "sources": [
+   {
+    "label": "U.S. Small Business Administration, Business Guide (official)",
+    "url": "https://legacy.sba.gov/business-guide"
+   }
+  ],
   "tags": [
    "validation",
    "market research",
@@ -512,12 +660,6 @@
    "Validate price and delivery economics, then proceed, revise or stop."
   ],
   "title": "How to Validate a Business Idea Before You Spend Serious Money",
-  "sources": [
-   {
-    "label": "U.S. Small Business Administration, Business Guide (official)",
-    "url": "https://legacy.sba.gov/business-guide"
-   }
-  ],
   "updated": "2026-12-31"
  },
  {
@@ -537,12 +679,12 @@
     "q": "How much reserve should a startup keep?"
    },
    {
-    "q": "What startup costs do founders forget most?",
-    "a": "Insurance, software subscriptions, travel, payment fees, tax set-asides and their own living costs while sales build. Listing monthly costs honestly, including a zero-sales month, prevents most surprises."
+    "a": "Insurance, software subscriptions, travel, payment fees, tax set-asides and their own living costs while sales build. Listing monthly costs honestly, including a zero-sales month, prevents most surprises.",
+    "q": "What startup costs do founders forget most?"
    },
    {
-    "q": "Should I borrow to cover startup costs?",
-    "a": "Borrow only against a tested offer with predictable repayments, and compare the full cost of credit. Borrowing to test an unproven idea turns a cheap lesson into a long debt. Qualified local advice matters here."
+    "a": "Borrow only against a tested offer with predictable repayments, and compare the full cost of credit. Borrowing to test an unproven idea turns a cheap lesson into a long debt. Qualified local advice matters here.",
+    "q": "Should I borrow to cover startup costs?"
    }
   ],
   "intro": "Startup costs are easier to manage when you separate them into three types: one-time costs to get started, fixed costs that recur each month, and variable costs that rise with each sale. This simple structure shows how much cash you need before launch, what you must cover every month and whether each sale actually contributes enough to keep the business going.",
@@ -583,6 +725,7 @@
     ]
    },
    {
+    "example": "Illustrative only: one-off costs of 2,000 plus monthly costs of 600 mean a three-month cushion of 1,800, so the founder needs about 3,800 before launch, not 2,000. Replace every figure with your own quotes.",
     "heading": "Worked startup budget: one-off, monthly, cushion",
     "paras": [
      "Split every cost into three buckets. One-off costs happen once, monthly costs repeat whether you sell or not, and the cushion covers slow months. Founders usually remember equipment and forget insurance, software, travel and their own living costs during ramp-up. Write the pessimistic version first, then see if the idea still works."
@@ -615,11 +758,16 @@
        "What does each extra sale cost me?"
       ]
      ]
-    },
-    "example": "Illustrative only: one-off costs of 2,000 plus monthly costs of 600 mean a three-month cushion of 1,800, so the founder needs about 3,800 before launch, not 2,000. Replace every figure with your own quotes."
+    }
    }
   ],
   "slug": "startup-costs-explained",
+  "sources": [
+   {
+    "label": "U.S. Small Business Administration, Business Guide: 10 steps to start your business (official)",
+    "url": "https://legacy.sba.gov/business-guide/10-steps-start-your-business"
+   }
+  ],
   "tags": [
    "startup costs",
    "break-even",
@@ -633,12 +781,6 @@
    "Watch cash timing, not just profit on paper."
   ],
   "title": "Startup Costs Explained: One-time, Fixed and Variable Costs",
-  "sources": [
-   {
-    "label": "U.S. Small Business Administration, Business Guide: 10 steps to start your business (official)",
-    "url": "https://legacy.sba.gov/business-guide/10-steps-start-your-business"
-   }
-  ],
   "updated": "2026-12-31"
  },
  {
@@ -656,9 +798,22 @@
    {
     "a": "Yes, if it develops a repeatable scalable model, but the funding, hiring and growth expectations usually change with that shift.",
     "q": "Can a small business become a startup?"
+   },
+   {
+    "a": "Either can. Small businesses produce reliable owner income for many people; startups produce rare large outcomes and many failures. Compare expected value and lifestyle, not headlines.",
+    "q": "Which path makes more money?"
+   },
+   {
+    "a": "Yes. Many ventures settle into profitable, steady operation when growth slows or founders choose income over scale. That is a valid outcome, though venture investors may not see it that way.",
+    "q": "Can a startup become a small business?"
+   },
+   {
+    "a": "Not by rule, but the workload and skill range usually exceed one person. Small businesses are more often solo by design. Choose based on gaps you cannot hire for yet.",
+    "q": "Do I need a co-founder for a startup?"
    }
   ],
   "intro": "People often use small business and startup as if they mean the same thing, but the models usually differ in ambition, growth speed and how money is raised. Neither path is automatically better. Understanding the difference helps you choose pricing, hiring, funding and measures of success that match the kind of company you actually want to build.",
+  "metaDescription": "Small business vs startup: the real difference is the growth model. Compare funding, risk, customers and success measures, then choose your path.",
   "sections": [
    {
     "heading": "The core difference: growth model",
@@ -694,9 +849,71 @@
      "Ask what outcome you want in three to five years, how much risk you can carry, whether the offer can scale without proportional staff increases and how customers are acquired. If growth requires your personal hours for every sale, you may have a strong small business or a productised service rather than a classic startup.",
      "You can also change path over time. Some small businesses develop scalable products, and some startups settle into profitable niche companies. Review the model honestly as evidence arrives. The best choice is the one whose funding, pace and daily work you can sustain while serving customers well."
     ]
+   },
+   {
+    "example": "Illustrative example only: a design studio billing 15,000 currency units a month with two staff and 4,000 owner income is a healthy small business. The same team building a design tool needs thousands of subscribers to matter, so it must spend ahead of revenue. Calling the studio a failed startup, or the tool a hobby, uses the wrong scoreboard for both.",
+    "heading": "Side by side: the decision table",
+    "paras": [
+     "Use this table before you choose funding, pricing or hiring. Most pain in early businesses comes from mixing models: startup spending on small-business revenue, or small-business caution in a market that rewards speed."
+    ],
+    "table": {
+     "head": [
+      "Question",
+      "Small business",
+      "Startup"
+     ],
+     "rows": [
+      [
+       "Growth aim",
+       "Steady and profitable",
+       "Fast and repeatable"
+      ],
+      [
+       "Market",
+       "Local or defined niche",
+       "Large, often national or global"
+      ],
+      [
+       "Funding",
+       "Savings, debt, cash flow",
+       "Angel and venture equity common"
+      ],
+      [
+       "Owner role",
+       "Operator, often hands-on",
+       "Builder of systems and team"
+      ],
+      [
+       "Success measure",
+       "Profit and owner income",
+       "Growth, retention, market share"
+      ],
+      [
+       "Exit expectation",
+       "Optional, often lifestyle first",
+       "Investors usually expect an exit"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Locality: the label does not change your legal duties",
+    "paras": [
+     "Whether you call yourself a startup or a small business, registration, tax and employment duties follow your country and state or province, not your pitch deck. In the United States that means state registration and IRS federal tax; in the United Kingdom, Companies House or HMRC; in Canada and Australia, federal plus provincial or state rules. Investor rules also differ by jurisdiction, so equity fundraising needs local legal advice wherever you are."
+    ]
    }
   ],
   "slug": "small-business-vs-startup",
+  "sources": [
+   {
+    "label": "U.S. Small Business Administration: Business guide",
+    "url": "https://www.sba.gov/business-guide"
+   },
+   {
+    "label": "Investor.gov (U.S. SEC): Investing basics",
+    "url": "https://www.investor.gov/introduction-investing"
+   }
+  ],
   "tags": [
    "startup",
    "small business",
@@ -709,7 +926,8 @@
    "Use the scoreboard that matches your chosen path.",
    "You can change path as evidence and goals evolve."
   ],
-  "title": "Small Business vs Startup: What Is the Real Difference?"
+  "title": "Small Business vs Startup: What Is the Real Difference?",
+  "updated": "2026-12-31"
  },
  {
   "category": "marketing-sales",
@@ -728,12 +946,12 @@
     "q": "How do I ask for referrals?"
    },
    {
-    "q": "How do I get customers with no marketing budget?",
-    "a": "Direct outreach to named buyers, partnerships with businesses that already serve them, and a small paid trial offer. Track conversations to sales, and spend time on the channel that produces paying customers."
+    "a": "Direct outreach to named buyers, partnerships with businesses that already serve them, and a small paid trial offer. Track conversations to sales, and spend time on the channel that produces paying customers.",
+    "q": "How do I get customers with no marketing budget?"
    },
    {
-    "q": "Should I offer discounts to win first customers?",
-    "a": "A defined trial at a fair price teaches you more than a deep discount, which attracts bargain hunters and hides whether the real price works. If you discount, set the end date and normal price in writing."
+    "a": "A defined trial at a fair price teaches you more than a deep discount, which attracts bargain hunters and hides whether the real price works. If you discount, set the end date and normal price in writing.",
+    "q": "Should I offer discounts to win first customers?"
    }
   ],
   "intro": "Your first customers rarely come from a large advertising campaign. They usually come from a clear offer, direct conversations with the right people and proof that you can deliver. A small budget forces focus, which is an advantage at this stage. The aim is to learn which message, channel and price produce paid work, not to look busy on every platform.",
@@ -774,6 +992,7 @@
     ]
    },
    {
+    "example": "Illustrative only: a bookkeeper messages 30 local trades firms, offers a fixed-price cleanup of one month of records, and wins 4 trials. That beats a month of posting to an audience of zero.",
     "heading": "First 10 customers: channel decision table",
     "paras": [
      "Your first customers rarely come from ads. They come from direct outreach, partnerships and places your buyers already gather. Pick two channels you can work weekly and ignore the rest for 90 days. Track conversations, trials and sales per channel, then double down on the one that produces paying customers, not likes."
@@ -811,11 +1030,16 @@
        "List one clear offer, priced honestly"
       ]
      ]
-    },
-    "example": "Illustrative only: a bookkeeper messages 30 local trades firms, offers a fixed-price cleanup of one month of records, and wins 4 trials. That beats a month of posting to an audience of zero."
+    }
    }
   ],
   "slug": "how-to-get-first-customers",
+  "sources": [
+   {
+    "label": "U.S. Small Business Administration, Business Guide (official)",
+    "url": "https://legacy.sba.gov/business-guide"
+   }
+  ],
   "tags": [
    "first customers",
    "marketing",
@@ -829,12 +1053,6 @@
    "Track sources and follow up; measure paid work, not likes."
   ],
   "title": "How to Get Your First Customers Without a Big Budget",
-  "sources": [
-   {
-    "label": "U.S. Small Business Administration, Business Guide (official)",
-    "url": "https://legacy.sba.gov/business-guide"
-   }
-  ],
   "updated": "2026-12-31"
  },
  {
@@ -852,9 +1070,22 @@
    {
     "a": "Review it when customer behaviour, costs, channels or competitors change, and during regular planning cycles.",
     "q": "How often should I review my business model?"
+   },
+   {
+    "a": "The model describes how value is created, delivered and captured. Strategy is the set of choices about where to compete and how to win against alternatives. Models can be copied; strategy is harder to copy.",
+    "q": "What is the difference between a business model and a strategy?"
+   },
+   {
+    "a": "You can adopt a proven structure, such as subscription or marketplace, but your customer, costs and channels still need local evidence. Proven elsewhere is a hypothesis here, not proof.",
+    "q": "Can I copy a proven business model?"
+   },
+   {
+    "a": "The one with evidence against it: customers not buying points to customer or value; buying but not staying points to value or relationships; staying but losing money points to price or costs.",
+    "q": "Which block should I fix first?"
    }
   ],
   "intro": "A business model describes how an organisation creates value for customers, delivers that value and captures enough revenue to sustain itself. It is more than a product idea or a price list. When the parts fit together, marketing, operations and finance support each other. When they conflict, even a popular product can struggle to make money. Mapping the model on one page helps founders, teams and advisers discuss the same assumptions clearly before making expensive commitments.",
+  "metaDescription": "What is a business model? The 9 building blocks explained with a fit-check table, a worked example and how to review your model as evidence arrives.",
   "sections": [
    {
     "heading": "Customers and value proposition",
@@ -890,9 +1121,71 @@
      "The cost structure summarises major fixed and variable costs created by the other blocks. A premium service model carries different costs from a low-price, high-volume model. Compare total costs with revenue under cautious volume assumptions. If the model only works at unrealistic scale, redesign it before committing heavily.",
      "Finally, check fit across all nine blocks. Does the channel reach the segment? Does the relationship style match price? Do resources support the promised quality? Review the model when customers, technology or costs change. A one-page map is useful only if it leads to decisions and tests."
     ]
+   },
+   {
+    "example": "Illustrative example only: a subscription box charges 30 currency units a month. Product and postage cost 19, payment fees 1, and acquiring each customer costs 25 in ads. First-month contribution is 30 minus 20 minus 25, a loss of 15. The model only works if customers stay at least three months, so retention, not launch sales, is the number to watch.",
+    "heading": "Check the fit between blocks",
+    "paras": [
+     "A model fails at the joins. A premium value proposition with discount channels, or high-touch relationships on low prices, breaks quietly. Run this fit check whenever you change price, channel or customer."
+    ],
+    "table": {
+     "head": [
+      "Join to check",
+      "Healthy sign",
+      "Warning sign"
+     ],
+     "rows": [
+      [
+       "Customer and value",
+       "Named segment, specific problem solved",
+       "Everyone is the customer"
+      ],
+      [
+       "Value and price",
+       "Price reflects outcome and alternatives",
+       "Price set by cost-plus habit only"
+      ],
+      [
+       "Channel and margin",
+       "Channel cost fits the price",
+       "Ads cost more than first-order margin"
+      ],
+      [
+       "Relationships and cost",
+       "Service level matches what customers pay",
+       "Free high-touch support on low prices"
+      ],
+      [
+       "Resources and promise",
+       "You can deliver at the promised quality",
+       "Sales promise operations cannot keep"
+      ],
+      [
+       "Revenue and costs",
+       "Repeat revenue covers fixed costs",
+       "Every month starts from zero"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Locality: models travel, rules do not",
+    "paras": [
+     "The nine blocks apply in any country, but consumer law, tax on sales, employment rules and payment regulation are local. Selling into the United States, United Kingdom, European Union, Canada or Australia each brings different tax registration, privacy and consumer-protection duties. Put your target jurisdictions in the model itself, next to channels and partners, so expansion costs are visible before you commit."
+    ]
    }
   ],
   "slug": "business-model-explained",
+  "sources": [
+   {
+    "label": "U.S. Small Business Administration: Plan your business",
+    "url": "https://www.sba.gov/business-guide/plan-your-business"
+   },
+   {
+    "label": "GOV.UK: Set up a business",
+    "url": "https://www.gov.uk/set-up-business"
+   }
+  ],
   "tags": [
    "business model",
    "strategy",
@@ -905,7 +1198,8 @@
    "Pricing must reflect value, alternatives and delivery cost.",
    "Check fit across all nine blocks before scaling."
   ],
-  "title": "What Is a Business Model? The 9 Building Blocks Explained"
+  "title": "What Is a Business Model? The 9 Building Blocks Explained",
+  "updated": "2026-12-31"
  },
  {
   "category": "startups",
@@ -922,9 +1216,22 @@
    {
     "a": "Usually focus first on retention and core value. Scaling acquisition into weak retention wastes money and hides the real problem.",
     "q": "Should we scale marketing before fit?"
+   },
+   {
+    "a": "There is no standard timeline. Some products show retention within weeks; others need several iterations over a year or more. Judge by cohort behaviour improving, not by calendar or funding announcements.",
+    "q": "How long does product-market fit take?"
+   },
+   {
+    "a": "No. A waitlist proves curiosity. Fit is proven when people use, pay, stay and refer after the novelty wears off.",
+    "q": "Is a waitlist proof of fit?"
+   },
+   {
+    "a": "That is often exactly how fit starts. Serve that segment deeply, learn why they stay, then expand to adjacent segments with evidence instead of diluting the product for everyone.",
+    "q": "What if only a small segment loves the product?"
    }
   ],
   "intro": "Product-market fit means a defined group of customers finds your product valuable enough to buy, keep using and recommend without constant persuasion. It is not a launch announcement or a spike of curiosity. Fit is shown in behaviour over time: retention, repeat purchase, referrals and willingness to pay at a price that supports the business. This guide explains the signs to trust, the tests worth running and the practical steps to take when evidence is still mixed or weak.",
+  "metaDescription": "Product-market fit signs and tests: retention, repeat purchase and referrals, a fit scoreboard table, and what to do before scaling marketing spend.",
   "sections": [
    {
     "heading": "What product-market fit really means",
@@ -960,9 +1267,72 @@
      "When retention and referrals strengthen in a segment, invest in reliable delivery and repeatable acquisition. Document the sales process, improve onboarding and protect quality as volume rises. Growth can expose support, infrastructure and hiring weaknesses, so scale in steps you can monitor rather than all at once.",
      "Keep measuring fit as you expand. A new segment, price or channel can dilute the very behaviour that signalled fit. Review cohort retention, customer reasons for buying and unit economics together. Product-market fit is not a trophy you keep forever; it is a condition you maintain as markets change."
     ]
+   },
+   {
+    "example": "Illustrative example only: 100 trial users start in January. By March, 55 still use the product weekly, 30 have paid, and 12 arrived by referral. A second segment of 100 keeps only 8 users. Fit is appearing in the first segment, so narrow marketing and product work there instead of averaging the two into a meaningless 31 percent.",
+    "heading": "A simple fit scoreboard",
+    "paras": [
+     "Track these by segment and cohort, not as one blended average. Fit in one segment can hide failure in another, and the segment with real fit is where scaling money belongs."
+    ],
+    "table": {
+     "head": [
+      "Signal",
+      "Weak fit",
+      "Strong fit",
+      "How to measure"
+     ],
+     "rows": [
+      [
+       "Retention",
+       "Most users leave quickly",
+       "A stable core stays month after month",
+       "Cohort retention by start month"
+      ],
+      [
+       "Repeat purchase",
+       "One-off buying, discount driven",
+       "Reorders without heavy promotion",
+       "Repeat rate and time to second order"
+      ],
+      [
+       "Referrals",
+       "Growth only from paid ads",
+       "Customers bring customers",
+       "Share of new customers from referral"
+      ],
+      [
+       "Willingness to pay",
+       "Price objections dominate",
+       "Customers accept price, ask for more",
+       "Win rate at full price, expansion revenue"
+      ],
+      [
+       "Disappointment test",
+       "Few would mind if you closed",
+       "Many would be very disappointed",
+       "Survey of active users, honestly sampled"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Locality: fit is per market, not global",
+    "paras": [
+     "Product-market fit does not automatically cross borders. Language, price sensitivity, payment habits, regulation and competitors differ between, for example, the United States, United Kingdom, Canada and Australia, and even between cities. Treat each new country or region as a fresh fit test with its own cohort numbers, and check local consumer and privacy rules before launch rather than after complaints."
+    ]
    }
   ],
   "slug": "product-market-fit",
+  "sources": [
+   {
+    "label": "U.S. Small Business Administration: Market research and competitive analysis",
+    "url": "https://www.sba.gov/business-guide/plan-your-business/market-research-competitive-analysis"
+   },
+   {
+    "label": "GOV.UK: Set up a business",
+    "url": "https://www.gov.uk/set-up-business"
+   }
+  ],
   "tags": [
    "product-market fit",
    "startups",
@@ -975,6 +1345,7 @@
    "Test with cohorts, interviews and pricing experiments.",
    "Narrow the segment and fix friction before scaling spend."
   ],
-  "title": "Product-Market Fit: Signs, Tests and What to Do Next"
+  "title": "Product-Market Fit: Signs, Tests and What to Do Next",
+  "updated": "2026-12-31"
  }
 ]

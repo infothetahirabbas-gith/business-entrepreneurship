@@ -14,9 +14,22 @@
    {
     "a": "Yes, many businesses combine sources for different purposes, such as a grant for innovation, debt for equipment and equity for expansion. Make sure the combined obligations and reporting duties remain manageable.",
     "q": "Can a business combine debt, equity and grants?"
+   },
+   {
+    "a": "Enough to reach the next proof point, such as product-market fit or break-even, plus a buffer for delays. Raising far more than the plan needs dilutes ownership and can hide weak discipline.",
+    "q": "How much should a startup raise?"
+   },
+   {
+    "a": "Instruments that let investors fund now and convert into shares later, usually at the next priced round. Terms vary and carry legal consequences, so use qualified local advice.",
+    "q": "What is a convertible note or SAFE?"
+   },
+   {
+    "a": "Yes, that is bootstrapping. It preserves ownership and forces customer focus, at the cost of slower growth. Many durable businesses never raise outside capital.",
+    "q": "Can founders fund a startup from revenue alone?"
    }
   ],
   "intro": "Choosing how to fund a startup is not only a question of how much money you can raise. The type of funding shapes who owns the business, what you must repay, how much control you keep and how much pressure you face each month. Debt, equity and grants work in very different ways, and the right choice depends on your revenue, your assets, your growth plans and your tolerance for risk. This guide explains each option in plain language so you can compare them calmly before you apply, pitch or sign anything.",
+  "metaDescription": "Startup funding options explained: debt, equity and grants compared in one table, with a worked cost example and questions to ask before signing.",
   "sections": [
    {
     "heading": "Debt: borrowing money you must repay",
@@ -52,9 +65,72 @@
      "Compare the total cost, not only the headline rate or valuation. For debt, include fees, interest, security and what happens if you miss payments. For equity, understand voting rights, liquidation preferences, anti-dilution terms and how future rounds affect your share. For grants, confirm eligible costs, match funding duties and reporting deadlines in writing.",
      "Also test the downside. Model a slower sales case and ask whether the business can still meet repayments, payroll and tax obligations under local rules. Keep documents organised, separate business and personal finances, and get qualified legal and accounting advice in your jurisdiction before signing. Good funding should give you time and options, not trap the business."
     ]
+   },
+   {
+    "example": "Illustrative example only: borrowing 50,000 currency units at 8 percent annual interest over five years costs roughly 1,014 a month and about 10,800 in total interest. Raising the same 50,000 by selling 10 percent of the company costs nothing monthly, but if the company later sells for 2,000,000, that 10 percent is worth 200,000. Cheap money depends on the outcome, which is why the choice is strategic, not just financial.",
+    "heading": "Debt, equity and grants side by side",
+    "paras": [
+     "Match the funding type to what the money must do. Debt suits predictable cash flow, equity suits uncertain high growth, and grants suit defined projects that meet a funder's public goals."
+    ],
+    "table": {
+     "head": [
+      "Feature",
+      "Debt",
+      "Equity",
+      "Grants"
+     ],
+     "rows": [
+      [
+       "Repayment",
+       "Required, with interest",
+       "None, investors own a share",
+       "None if conditions are met"
+      ],
+      [
+       "Ownership",
+       "You keep it",
+       "Diluted each round",
+       "You keep it"
+      ],
+      [
+       "Control",
+       "Lender conditions only",
+       "Investor rights and board seats",
+       "Reporting and project restrictions"
+      ],
+      [
+       "Best for",
+       "Equipment, working capital, proven sales",
+       "Fast growth, uncertain returns",
+       "Innovation, jobs, regional development"
+      ],
+      [
+       "Main risk",
+       "Repayments in bad months",
+       "Pressure to grow and exit",
+       "Competition, delays, compliance"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Locality: funding rules are jurisdictional",
+    "paras": [
+     "Securities law, grant eligibility and loan programmes differ by country and often by state, province or region. In the United States, the SEC and state regulators govern equity offers, and the Small Business Administration backs some loans. In the United Kingdom, the Financial Conduct Authority regulates investment promotions and GOV.UK lists finance support. Canada and Australia have their own federal and regional programmes. Never accept investment or sign loan documents without advice qualified in your jurisdiction."
+    ]
    }
   ],
   "slug": "startup-funding-options",
+  "sources": [
+   {
+    "label": "U.S. Small Business Administration: Fund your business",
+    "url": "https://www.sba.gov/business-guide/plan-your-business/fund-your-business"
+   },
+   {
+    "label": "Investor.gov (U.S. SEC): Investing basics",
+    "url": "https://www.investor.gov/introduction-investing"
+   }
+  ],
   "tags": [
    "startup funding",
    "debt finance",
@@ -67,7 +143,8 @@
    "Grants are non-dilutive but restricted, competitive and project specific.",
    "Match the funding type and term to the purpose and stage of the business."
   ],
-  "title": "Startup Funding Options Explained: Debt, Equity and Grants"
+  "title": "Startup Funding Options Explained: Debt, Equity and Grants",
+  "updated": "2026-12-31"
  },
  {
   "category": "entrepreneurship",
@@ -84,9 +161,22 @@
    {
     "a": "No. Bootstrapped businesses can become large, but growth is funded by profits so it may be slower. The path suits models with early revenue and manageable capital needs.",
     "q": "Is bootstrapping only for small businesses?"
+   },
+   {
+    "a": "Yes, the model depends on a minority of companies returning the fund through acquisition or public listing. If you do not want that path, venture money is the wrong fuel.",
+    "q": "Do venture capitalists expect every company to exit?"
+   },
+   {
+    "a": "Control depends on documents, not just percentage: board seats, veto rights and liquidation preferences matter. Read terms with a lawyer qualified in your jurisdiction.",
+    "q": "Can I take a small amount of venture money and stay in control?"
+   },
+   {
+    "a": "Usually capital-constrained, but customer revenue is the clearest proof a model works, and profitable bootstrapped firms can later raise from strength or never need to.",
+    "q": "Is bootstrapping slower by definition?"
    }
   ],
   "intro": "Every founder faces a version of the same choice: grow with the money the business itself generates, or raise venture capital to move faster. Neither path is morally better, and neither guarantees success. Bootstrapping and venture capital create different incentives, timelines and pressures, and they suit different kinds of businesses. Understanding those differences early helps you avoid raising money you do not need, or starving a business that genuinely needs capital to compete. This guide compares both paths honestly.",
+  "metaDescription": "Bootstrapping vs venture capital: control, speed, dilution and lifestyle trade-offs compared, with a worked dilution example to decide your path.",
   "sections": [
    {
     "heading": "What bootstrapping really means",
@@ -122,9 +212,71 @@
      "Start by defining success in your own terms: income, independence, impact, company size and time horizon. Then map how much capital the plan truly needs, when it is needed and what milestones that money would buy. If customer revenue can fund the next milestone in reasonable time, bootstrapping keeps your options open.",
      "If you pursue venture capital, prepare evidence of demand, a clear use of funds and an understanding of dilution and governance, with legal advice in your jurisdiction. You can also sequence the paths: bootstrap to prove demand, then raise later from strength. The best choice is the one that fits the business you actually want to build."
     ]
+   },
+   {
+    "example": "Illustrative example only: a founder sells 20 percent for 500,000 currency units, valuing the company at 2,500,000. A later round sells another 20 percent of the enlarged company, leaving the founder with 64 percent before any option pool. If the company exits at 10,000,000, the founder share is 6,400,000. A bootstrapped rival exiting at 3,000,000 with 100 percent keeps 3,000,000. Venture only wins for the founder if scale truly arrives.",
+    "heading": "The trade-offs in one table",
+    "paras": [
+     "Neither path is morally better. They optimise for different outcomes, and the honest question is which outcome you actually want, at what risk, over what timeline."
+    ],
+    "table": {
+     "head": [
+      "Dimension",
+      "Bootstrapping",
+      "Venture capital"
+     ],
+     "rows": [
+      [
+       "Control",
+       "Founder keeps decisions",
+       "Board and investor rights shared"
+      ],
+      [
+       "Speed",
+       "Limited by cash flow",
+       "Capital to hire and market ahead of revenue"
+      ],
+      [
+       "Profit focus",
+       "Required from early on",
+       "Growth first, profit later"
+      ],
+      [
+       "Personal risk",
+       "Often savings and personal guarantees",
+       "Dilution and performance pressure"
+      ],
+      [
+       "Failure mode",
+       "Slow starvation, burnout",
+       "Running out of runway between rounds"
+      ],
+      [
+       "Best fit",
+       "Niche, services, steady markets",
+       "Large markets where speed wins"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Locality: venture markets are uneven",
+    "paras": [
+     "Venture capital concentrates in a few cities and countries, and terms, tax treatment and investor protections differ across the United States, United Kingdom, Canada, Australia and elsewhere. Bootstrapping support, from bank lending to local grants, is also local. Where you are based affects which path is realistically open, so research your own ecosystem and take jurisdiction-specific legal advice before signing a term sheet."
+    ]
    }
   ],
   "slug": "bootstrapping-vs-venture-capital",
+  "sources": [
+   {
+    "label": "U.S. Small Business Administration: Fund your business",
+    "url": "https://www.sba.gov/business-guide/plan-your-business/fund-your-business"
+   },
+   {
+    "label": "Investor.gov (U.S. SEC): Investing basics",
+    "url": "https://www.investor.gov/introduction-investing"
+   }
+  ],
   "tags": [
    "bootstrapping",
    "venture capital",
@@ -137,7 +289,8 @@
    "Customer revenue is the clearest early proof that a model works.",
    "Define your own version of success before choosing a funding path."
   ],
-  "title": "Bootstrapping vs Venture Capital: How to Choose Your Path"
+  "title": "Bootstrapping vs Venture Capital: How to Choose Your Path",
+  "updated": "2026-12-31"
  },
  {
   "category": "finance-accounting",
@@ -154,9 +307,22 @@
    {
     "a": "Monthly review is a practical rhythm for most small businesses, with closer monitoring when margins are thin. Use consistent categories so trends are comparable, and confirm tax treatment with a qualified local adviser.",
     "q": "How often should I calculate profit?"
+   },
+   {
+    "a": "It depends on industry and model: software margins run high, retail and hospitality run thin. Compare against your own trend and similar businesses, not a universal number.",
+    "q": "What is a good profit margin?"
+   },
+   {
+    "a": "Because profit records sales when earned, while cash arrives when customers pay, and stock, equipment and tax bills consume cash on their own schedule. Review cash flow alongside profit.",
+    "q": "Why is my business profitable but short of cash?"
+   },
+   {
+    "a": "Usually price, direct costs or fixed-cost discipline, in that order of leverage. Small price rises on retained customers often beat large cost cuts that damage quality.",
+    "q": "How do I improve net profit fastest?"
    }
   ],
   "intro": "Profit is often spoken about as one number, but a business actually has several profit levels, and each answers a different question. Gross profit shows whether your core product or service earns more than its direct costs. Operating profit shows whether the underlying operation works after everyday expenses. Net profit shows what remains after interest and tax. Confusing these levels leads to poor pricing and spending decisions. This guide explains each formula clearly, with illustrative numbers only.",
+  "metaDescription": "How to calculate gross, operating and net profit, with margins, a worked example in one table, and why profit is not the same as cash flow.",
   "sections": [
    {
     "heading": "Start with revenue and direct costs",
@@ -192,9 +358,76 @@
      "Read the levels as a funnel. Weak gross profit points to pricing, purchasing or delivery problems. Strong gross profit but weak operating profit points to overhead. Healthy operating profit but weak net profit points to interest costs or tax effects. This sequence helps you fix the right problem instead of cutting costs blindly.",
      "Review profit monthly, compare with prior periods and budget, and investigate unusual movements rather than reacting to one month alone. Keep records accurate, separate personal spending and ask a qualified accountant in your jurisdiction to confirm classifications and tax treatment. Clear profit levels turn financial reports into practical management tools."
     ]
+   },
+   {
+    "example": "Illustrative numbers only, in any currency: if revenue falls 10 percent to 18,000 while direct costs fall proportionally to 7,200, gross profit becomes 10,800. Operating expenses stay 9,500, so operating profit drops from 2,500 to 1,300, nearly halving on a tenth less revenue. That leverage is why fixed costs deserve respect.",
+    "heading": "Worked example: three profit levels in one table",
+    "paras": [
+     "The same month, read three ways. Each level answers a different question, and a healthy gross margin can still hide an operating loss."
+    ],
+    "table": {
+     "head": [
+      "Line",
+      "Amount (illustrative)",
+      "What it tells you"
+     ],
+     "rows": [
+      [
+       "Revenue",
+       "20,000",
+       "Total sales in the month"
+      ],
+      [
+       "Direct costs",
+       "8,000",
+       "Materials and direct labour for what sold"
+      ],
+      [
+       "Gross profit",
+       "12,000 (60 percent margin)",
+       "Pricing and direct costs are working"
+      ],
+      [
+       "Operating expenses",
+       "9,500",
+       "Rent, salaries, marketing, software, insurance"
+      ],
+      [
+       "Operating profit",
+       "2,500 (12.5 percent margin)",
+       "The core operation earns money"
+      ],
+      [
+       "Interest and tax",
+       "700",
+       "Cost of borrowing plus tax charge"
+      ],
+      [
+       "Net profit",
+       "1,800 (9 percent margin)",
+       "What remains for owners and reinvestment"
+      ]
+     ]
+    }
+   },
+   {
+    "heading": "Locality: tax and reporting rules differ",
+    "paras": [
+     "Profit definitions travel, but tax treatment does not. In the United States, federal tax through the IRS combines with state taxes; in the United Kingdom, HMRC sets corporation tax and sole-trader income tax; Canada and Australia have their own federal and provincial or state systems. Accounting standards and filing duties also vary by entity type and size. Use this guide for management understanding, and a qualified local accountant for filings."
+    ]
    }
   ],
   "slug": "how-to-calculate-profit",
+  "sources": [
+   {
+    "label": "IRS (United States): Businesses",
+    "url": "https://www.irs.gov/businesses"
+   },
+   {
+    "label": "GOV.UK: Business tax",
+    "url": "https://www.gov.uk/browse/business/business-tax"
+   }
+  ],
   "tags": [
    "profit",
    "gross profit",
@@ -207,7 +440,8 @@
    "Net profit is the final result after interest and tax.",
    "Profit is not cash, so review cash flow and the balance sheet too."
   ],
-  "title": "How to Calculate Profit: Gross, Operating and Net Profit"
+  "title": "How to Calculate Profit: Gross, Operating and Net Profit",
+  "updated": "2026-12-31"
  },
  {
   "category": "finance-accounting",
@@ -226,12 +460,12 @@
     "q": "What is the fastest way to improve cash flow?"
    },
    {
-    "q": "Why is my business profitable but short of cash?",
-    "a": "Timing. You pay wages, rent and suppliers before customers pay you, and stock or unpaid invoices trap cash. Faster invoicing, deposits and a weekly forecast expose and shrink the gap."
+    "a": "Timing. You pay wages, rent and suppliers before customers pay you, and stock or unpaid invoices trap cash. Faster invoicing, deposits and a weekly forecast expose and shrink the gap.",
+    "q": "Why is my business profitable but short of cash?"
    },
    {
-    "q": "How often should I check cash flow?",
-    "a": "Weekly for most small firms. A rolling 13-week forecast of money in and out gives early warning while you can still chase invoices, delay spending or arrange credit calmly."
+    "a": "Weekly for most small firms. A rolling 13-week forecast of money in and out gives early warning while you can still chase invoices, delay spending or arrange credit calmly.",
+    "q": "How often should I check cash flow?"
    }
   ],
   "intro": "A business can show a healthy profit and still struggle to pay wages, rent or suppliers. The reason is timing. Profit records sales when they are earned, while cash arrives when customers actually pay, and bills often fall due before that money lands. Growth can make the gap worse because you buy stock and hire ahead of revenue. Cash flow management means seeing those gaps early and planning around them. This guide explains the common causes and the practical habits that help.",
@@ -272,6 +506,7 @@
     ]
    },
    {
+    "example": "Illustrative only: sales of 10,000 with 60-day payment terms and monthly costs of 6,000 leave a cash gap even in a profitable month. A 50 percent deposit on new work closes most of that gap without borrowing.",
     "heading": "Cash flow decision table: profit is not cash",
     "paras": [
      "A profitable month can still empty the bank account when customers pay late and bills leave early. Manage the timing, not just the totals. Review the four levers below weekly, and forecast the next 13 weeks so a gap shows up while you can still act. Illustrative figures only: replace them with your own."
@@ -304,11 +539,17 @@
        "Only checking the bank balance"
       ]
      ]
-    },
-    "example": "Illustrative only: sales of 10,000 with 60-day payment terms and monthly costs of 6,000 leave a cash gap even in a profitable month. A 50 percent deposit on new work closes most of that gap without borrowing."
+    }
    }
   ],
+  "seoTitle": "Cash Flow Management for Small Business",
   "slug": "cash-flow-management",
+  "sources": [
+   {
+    "label": "U.S. Small Business Administration, Business Guide (official)",
+    "url": "https://legacy.sba.gov/business-guide"
+   }
+  ],
   "tags": [
    "cash flow",
    "working capital",
@@ -322,13 +563,6 @@
    "Growth consumes cash, so model timing before expanding."
   ],
   "title": "Cash Flow Management: Why Profitable Businesses Still Run Out of Cash",
-  "seoTitle": "Cash Flow Management for Small Business",
-  "sources": [
-   {
-    "label": "U.S. Small Business Administration, Business Guide (official)",
-    "url": "https://legacy.sba.gov/business-guide"
-   }
-  ],
   "updated": "2026-12-31"
  },
  {
