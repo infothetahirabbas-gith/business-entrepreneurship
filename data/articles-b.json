@@ -224,6 +224,14 @@
    {
     "a": "Invoice immediately, follow up overdue payments, require deposits where appropriate and pause non-essential spending. These steps often help faster than cutting core costs, but lasting improvement needs forecasting and credit discipline.",
     "q": "What is the fastest way to improve cash flow?"
+   },
+   {
+    "q": "Why is my business profitable but short of cash?",
+    "a": "Timing. You pay wages, rent and suppliers before customers pay you, and stock or unpaid invoices trap cash. Faster invoicing, deposits and a weekly forecast expose and shrink the gap."
+   },
+   {
+    "q": "How often should I check cash flow?",
+    "a": "Weekly for most small firms. A rolling 13-week forecast of money in and out gives early warning while you can still chase invoices, delay spending or arrange credit calmly."
    }
   ],
   "intro": "A business can show a healthy profit and still struggle to pay wages, rent or suppliers. The reason is timing. Profit records sales when they are earned, while cash arrives when customers actually pay, and bills often fall due before that money lands. Growth can make the gap worse because you buy stock and hire ahead of revenue. Cash flow management means seeing those gaps early and planning around them. This guide explains the common causes and the practical habits that help.",
@@ -262,6 +270,42 @@
      "Fast growth consumes cash because stock, hiring and marketing are paid before new revenue arrives. Model the cash effect of growth plans, not only the profit effect, and phase expansion so receipts can fund the next step. Borrowing can bridge a timing gap, but it cannot fix a model that loses money on each sale.",
      "Warning signs include rising overdue invoices, using credit for routine payroll, delaying tax payments and relying on one large customer. Act on these early: tighten credit, reduce discretionary spend, speak to lenders and advisers before arrears build. Cash discipline is a management habit, not a one time rescue exercise."
     ]
+   },
+   {
+    "heading": "Cash flow decision table: profit is not cash",
+    "paras": [
+     "A profitable month can still empty the bank account when customers pay late and bills leave early. Manage the timing, not just the totals. Review the four levers below weekly, and forecast the next 13 weeks so a gap shows up while you can still act. Illustrative figures only: replace them with your own."
+    ],
+    "table": {
+     "head": [
+      "Lever",
+      "Action",
+      "Watch out for"
+     ],
+     "rows": [
+      [
+       "Invoice faster",
+       "Invoice the day work finishes, with clear terms",
+       "Waiting until month end to bill"
+      ],
+      [
+       "Collect sooner",
+       "Deposits, card payment, polite reminders",
+       "Letting one big customer set your terms"
+      ],
+      [
+       "Pay smarter",
+       "Match supplier payments to customer receipts",
+       "Paying every bill the day it arrives"
+      ],
+      [
+       "Forecast weekly",
+       "13-week rolling cash forecast",
+       "Only checking the bank balance"
+      ]
+     ]
+    },
+    "example": "Illustrative only: sales of 10,000 with 60-day payment terms and monthly costs of 6,000 leave a cash gap even in a profitable month. A 50 percent deposit on new work closes most of that gap without borrowing."
    }
   ],
   "slug": "cash-flow-management",
@@ -278,7 +322,14 @@
    "Growth consumes cash, so model timing before expanding."
   ],
   "title": "Cash Flow Management: Why Profitable Businesses Still Run Out of Cash",
-  "seoTitle": "Cash Flow Management for Small Business"
+  "seoTitle": "Cash Flow Management for Small Business",
+  "sources": [
+   {
+    "label": "U.S. Small Business Administration, Business Guide (official)",
+    "url": "https://legacy.sba.gov/business-guide"
+   }
+  ],
+  "updated": "2026-12-31"
  },
  {
   "category": "marketing-sales",

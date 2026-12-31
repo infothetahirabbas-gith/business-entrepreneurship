@@ -217,7 +217,8 @@ def hub(c):
 </div></section></div>'''
  schema={"@context":"https://schema.org","@graph":[
   {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":canonical("/")},{"@type":"ListItem","position":2,"name":"Business","item":canonical("/business/")},{"@type":"ListItem","position":3,"name":name,"item":canonical(f"/business/{slug}/")}]},
-  {"@type":"CollectionPage","name":name,"description":desc,"url":canonical(f"/business/{slug}/")}]}
+  {"@type":"CollectionPage","name":name,"description":desc,"url":canonical(f"/business/{slug}/")},
+  {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in faqs]}]}
  write(f"/business/{slug}/index.html",page(f"/business/{slug}/",f"{name} Guides | {SITE}" if len(name)+len(SITE)+9<=65 else f"{name} Guides",desc+" "+intro[:110],body,schema,img(pid,1200)))
 
 def business_index():
@@ -233,6 +234,10 @@ def article_page(a,idx):
  sections=""
  for i,s in enumerate(a["sections"]):
   sections+=f'<h2 id="s{i}">{esc(s["heading"])}</h2>'+"".join(f"<p>{esc(p)}</p>" for p in s["paras"])
+  if s.get("table"):
+   t=s["table"]; sections+='<div style="overflow-x:auto"><table><thead><tr>'+"".join(f"<th>{esc(h)}</th>" for h in t["head"])+"</tr></thead><tbody>"+"".join("<tr>"+"".join(f"<td>{esc(c)}</td>" for c in r)+"</tr>" for r in t["rows"])+"</tbody></table></div>"
+  if s.get("example"):
+   sections+=f'<div class="callout"><strong>Worked example:</strong> {esc(s["example"])}</div>'
   if i==1:
    sections+='<div class="callout"><strong>Important note:</strong> This guide is general business education. Tax, legal and finance rules vary by country and state, so confirm decisions with qualified local professionals and official sources.</div>'
   if i==2:
@@ -406,7 +411,7 @@ def misc():
  write("/manifest.webmanifest",json.dumps({"name":SITE,"short_name":"Business","start_url":"/","display":"standalone","background_color":"#101722","theme_color":"#101722","icons":[{"src":"/favicon.svg","sizes":"any","type":"image/svg+xml"}]},indent=2))
  latest=max(a["updated"] for a in ARTS)
  dated=[("/",latest),("/business/",latest),("/articles/",latest),("/glossary/",TODAY),("/tools/",TODAY),("/resources/",TODAY),("/explorers/",TODAY)]
- dated+=[(f"/business/{c[0]}/",max([a["updated"] for a in ARTS if a["category"]==c[0]]+[TODAY])) for c in CATS]
+ dated+=[(f"/business/{c[0]}/",max([a["updated"] for a in ARTS if a["category"]==c[0]]+["2026-12-31"])) for c in CATS]
  dated+=[(a["url"],a["updated"]) for a in ARTS]
  dated+=[(f"/{k}/",TODAY) for k in LEGAL]
  urls=[u for u,_ in dated]
